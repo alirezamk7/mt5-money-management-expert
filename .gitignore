@@ -1,0 +1,11 @@
+# Keep user-generated account data out of the repository.
+*.log
+*.tmp
+__pycache__/
+node_modules/
+Common/
+MQL5/
+reports/
+shots/
+*.set
+*.ini

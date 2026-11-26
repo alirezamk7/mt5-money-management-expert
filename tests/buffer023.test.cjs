@@ -1,0 +1,51 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const {install,body}=require('./mql-host.cjs');const results=[];
+function test(name,fn){try{fn();results.push({name,status:'PASS'});}catch(e){results.push({name,status:'FAIL',error:e.stack});}}
+const c={MathMax:Math.max,MathMin:Math.min,MathAbs:Math.abs,Finite:Number.isFinite,PointOf:s=>({XAU:.01,SOL:.001,XRP:.0001}[s]),
+ Price:(s,v)=>+v.toFixed(s==='XRP'?4:s==='SOL'?3:2),cfg:{swing_buffer:10,tp_mode:1,rr:2},SwingBuffer:s=>s==='XAU'?.2:.01,
+ Saved:(k,d)=>c.saved.has(k)?c.saved.get(k):d,SetSaved:(k,v)=>c.saved.set(k,v),U:String,N:String,TfAt:i=>[1,5,15,30,60][i],
+ _Symbol:'XAU',_Digits:2,ArraySize:a=>a.length,ArrayResize:(a,n)=>{while(a.length<n)a.push({});a.length=n;},InvalidatePreview:()=>{},Notify:s=>c.notes.push(s),
+ SyncPositions:()=>{},PositionSelectByTicket:t=>c.g_positions.some(p=>p.ticket===t),PositionGetDouble:()=>0,POSITION_SL:1,
+ StorePosition:i=>{const p=c.g_positions[i];c.SetSaved('p.'+p.id+'.buffer',p.management_buffer);},SavePositionStates:()=>{},GlobalVariablesFlush:()=>{},Audit:()=>{},
+ ApplyInitialManagedStop:i=>c.applied.push(i),g_position_loading:false,DefaultStopBufferPoints:()=>0};
+vm.createContext(c);
+for(const [n,args] of [['DefaultStopBufferPoints','symbol'],['LegacyManagedBufferPoints','symbol,mode'],['BufferedStop','symbol,buy,base,points'],['OrderBaseStop',''],['ChangeOrderBuffer','points'],['RefreshLegReward','index'],['SetPositionMode','mode']])install(c,n,args);
+function reset(){Object.assign(c,{saved:new Map(),notes:[],applied:[],_Symbol:'XAU',g_direction:0,g_order_buffer:20,g_submission:1,g_sl:99.8,g_tp:102.4,g_leg_count:2,g_next_leg:0,g_legs_initialized:true,g_legs:[{entry:101,sl:99.8,tp:103.4},{entry:100,sl:98.8,tp:102.4}],g_pending_tf:1,g_pending_buffer:0,g_selected:11,g_positions:[{ticket:11,id:101,symbol:'XAU',original_known:true,management_buffer:20},{ticket:12,id:102,symbol:'SOL',original_known:true,management_buffer:500}]});c.cfg={swing_buffer:10,tp_mode:1,rr:2,trail_tf:5,atr_period:14,atr_mult:1.5};}
+test('Point buffers adapt to the symbol tick scale and direction',()=>{reset();assert.equal(c.BufferedStop('XAU',true,100,20),99.8);assert.equal(c.BufferedStop('SOL',true,100,20),99.98);assert.equal(c.BufferedStop('XRP',false,.5,500),.55);});
+test('An explicit zero buffer is retained instead of becoming the global default',()=>{reset();c.saved.set('manageBuffer.XRP',0);assert.equal(c.DefaultStopBufferPoints('XRP'),0);assert.equal(c.BufferedStop('XAU',true,100,0),100);});
+test('Per-symbol defaults remain independent',()=>{reset();c.saved.set('manageBuffer.XAU',20);c.saved.set('manageBuffer.SOL',500);assert.equal(c.DefaultStopBufferPoints('XAU'),20);assert.equal(c.DefaultStopBufferPoints('SOL'),500);assert.equal(c.DefaultStopBufferPoints('XRP'),10);});
+test('Repeated buffer updates apply only the difference and preserve the same base stop',()=>{reset();assert.equal(c.OrderBaseStop(),100);assert(c.ChangeOrderBuffer(50));assert.equal(c.g_sl,99.5);assert.equal(c.OrderBaseStop(),100);assert(c.ChangeOrderBuffer(50));assert.equal(c.g_sl,99.5);assert(c.ChangeOrderBuffer(0));assert.equal(c.g_sl,100);assert.equal(c.saved.get('orderBuffer.XAU'),0);});
+test('A staged market remainder never changes the already executed first leg',()=>{reset();c.g_next_leg=1;const first={...c.g_legs[0]};assert(c.ChangeOrderBuffer(70));assert.deepEqual(c.g_legs[0],first);assert.equal(c.g_legs[1].sl,98.3);assert.equal(c.g_sl,99.8);});
+test('Reward multiple uses the final buffered SL of each remaining leg',()=>{reset();c.ChangeOrderBuffer(50);for(const p of c.g_legs)assert(Math.abs((p.tp-p.entry)/(p.entry-p.sl)-2)<1e-10);});
+test('A manually dragged final stop is not buffered a second time',()=>{reset();c.g_sl=99;c.g_legs[0].sl=99;assert.equal(c.OrderBaseStop(),99.2);c.RefreshLegReward(0);assert.equal(c.g_legs[0].sl,99);assert.equal(c.g_legs[0].tp,105);});
+test('Invalid values and unresolved submissions cannot mutate a preview',()=>{reset();for(const n of [-1,NaN,Infinity,20000]){const before=JSON.stringify(c.g_legs);assert.equal(c.ChangeOrderBuffer(n),false);assert.equal(JSON.stringify(c.g_legs),before);}c.g_submission=4;assert.equal(c.ChangeOrderBuffer(100),false);assert.equal(c.saved.size,0);});
+test('Management Apply stores only the chosen position buffer and its symbol default',()=>{reset();c.g_pending_buffer=250;c.SetPositionMode(3);assert.equal(c.g_positions[0].management_buffer,250);assert.equal(c.g_positions[1].management_buffer,500);assert.equal(c.saved.get('p.101.buffer'),250);assert.equal(c.saved.get('manageBuffer.XAU'),250);assert.deepEqual(c.applied,[0]);});
+test('Zero management buffer survives the same persistence route',()=>{reset();c.g_pending_buffer=0;c.SetPositionMode(2);assert.equal(c.saved.get('p.101.buffer'),0);assert.equal(c.saved.get('manageBuffer.XAU'),0);});
+test('A negative management draft is rejected before any persistence or stop request',()=>{reset();c.g_pending_buffer=-1;c.SetPositionMode(3);assert.equal(c.saved.size,0);assert.equal(c.applied.length,0);assert.equal(c.g_positions[0].management_buffer,20);});
+test('Original unknown risk still refuses R-step mode with a buffer draft',()=>{reset();c.g_positions[0].original_known=false;c.g_pending_buffer=30;c.SetPositionMode(1);assert.equal(c.saved.size,0);assert.equal(c.applied.length,0);});
+// Exercise the actual initialization and continuous trailing routes, including old-SL protection.
+const t={...c,SymbolInfoTick:(s,q)=>{Object.assign(q,{bid:101,ask:101.1});return true;},POSITION_TYPE:2,POSITION_TYPE_BUY:0,CanTrade:()=>true,g_day_locked:false,BulkTicketBusy:()=>false,
+ Swing:()=>100,ATR:()=>2,Tighten:(ticket,sl)=>{t.sent.push({ticket,sl});return true;},TimeCurrent:()=>500,iTime:()=>400,ChartSetInteger:()=>{},CHART_SHOW_TRADE_LEVELS:1,
+ PositionSelectByTicket:()=>true,PositionGetInteger:()=>t.side,PositionGetDouble:()=>t.old,SetSaved:()=>{},Saved:(k,v)=>v,ArraySize:a=>a.length};
+vm.createContext(t);install(t,'BufferedStop','symbol,buy,base,points');install(t,'ApplyInitialManagedStop','index',s=>s.replace('PositionState p=','let p='));
+function stopFixture(mode,buy=true,old=0){Object.assign(t,{side:buy?0:1,old,sent:[],g_positions:[{ticket:11,id:101,symbol:'XAU',mode,management_buffer:20,management_tf:5,management_atr_period:14,management_atr_mult:1.5,original_known:false}]});}
+test('Swing management offsets BUY and SELL away from the confirmed level',()=>{stopFixture(3);t.ApplyInitialManagedStop(0);assert.equal(t.sent[0].sl,99.8);stopFixture(3,false);t.ApplyInitialManagedStop(0);assert.equal(t.sent[0].sl,100.2);});
+test('ATR management adds the same independent buffer outside its ATR distance',()=>{stopFixture(2);t.ApplyInitialManagedStop(0);assert.equal(t.sent[0].sl,97.8);stopFixture(2,false);t.ApplyInitialManagedStop(0);assert.equal(t.sent[0].sl,104.3);});
+test('A larger buffer cannot loosen an already better live stop',()=>{stopFixture(3,true,100.5);t.ApplyInitialManagedStop(0);assert.equal(t.sent.length,0);});
+test('Continuing trailing uses each live position and saved buffer across different symbols',()=>{
+  Object.assign(t,{g_position_loading:false,g_positions_synchronized:true,g_last_trail:0,Lease:()=>true,U:String,cfg:{trail_newbar:false},
+    PositionSelectByTicket:ticket=>{t.selected=t.g_positions.find(p=>p.ticket===ticket);return !!t.selected;},PositionGetInteger:()=>t.selected.side,PositionGetDouble:()=>0,
+    Saved:(key,value)=>key==='p.102.buffer'?700:value,g_positions:[
+      {ticket:11,id:101,symbol:'XAU',side:0,mode:3,management_buffer:20,management_tf:5,initial_entry:90,initial_distance:0,original_known:false,last_attempt:0},
+      {ticket:12,id:102,symbol:'SOL',side:1,mode:3,management_buffer:500,management_tf:5,initial_entry:110,initial_distance:0,original_known:false,last_attempt:0}],sent:[]});
+  install(t,'ManageTrailing','');t.ManageTrailing();assert.deepEqual(t.sent,[{ticket:11,sl:99.8},{ticket:12,sl:100.7}]);assert.equal(t.g_positions[0].management_buffer,20);assert.equal(t.g_positions[1].management_buffer,700);
+});
+test('Upgrade preserves earlier ATR and R-step zero extra offsets while retaining the swing default',()=>{reset();assert.equal(c.LegacyManagedBufferPoints('XAU',1),0);assert.equal(c.LegacyManagedBufferPoints('XAU',2),0);assert.equal(c.LegacyManagedBufferPoints('XAU',3),10);assert.equal(c.LegacyManagedBufferPoints('XAU',0),10);});
+test('Explicit R-step buffer is used after reaching the existing R trigger',()=>{
+ Object.assign(t,{g_position_loading:false,g_positions_synchronized:true,g_last_trail:0,MathFloor:Math.floor,Lease:()=>true,U:String,cfg:{trail_newbar:false,trail_start_r:1,step_r:.5,distance_r:.5},
+ PositionSelectByTicket:()=>true,PositionGetInteger:()=>0,PositionGetDouble:()=>0,Saved:(k,v)=>v,g_positions:[{ticket:11,id:101,symbol:'XAU',mode:1,management_buffer:20,management_tf:5,initial_entry:100,initial_distance:1,original_known:true,last_attempt:0}],sent:[]});t.ManageTrailing();assert.equal(t.sent[0].sl,100.3);
+});
+test('Legacy 9-column CSV remains readable and obtains the per-position buffer from its own saved key',()=>{assert(body('RecoverPositionRow').includes('StringSplit(row,59,fields)!=9'));assert(body('RecoverPositionRow').includes('Saved(key+"buffer",LegacyManagedBufferPoints(p.symbol,p.mode))'));assert(body('StorePosition').includes('SetSaved(k+"buffer",g_positions[i].management_buffer)'));});
+test('Continuing trailing reads each position buffer instead of the shared SwingBuffer',()=>{const s=body('ManageTrailing');assert(s.includes('g_positions[i].management_buffer=Saved('));assert(s.includes('BufferedStop(s,buy,swing,g_positions[i].management_buffer)'));assert(!s.includes('SwingBuffer(s)'));});
+const report={method:'Production buffer, plan and managed-stop functions with explicit symbol/broker/persistence adapters; no account orders',passed:results.filter(r=>r.status==='PASS').length,failed:results.filter(r=>r.status==='FAIL').length,results};
+fs.writeFileSync(path.join(__dirname,'buffer023-results.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));if(report.failed)process.exitCode=1;

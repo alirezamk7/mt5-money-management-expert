@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" dir="ltr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alireza Trade Journal</title>
+<style>
+:root{color-scheme:dark;--bg:#101925;--card:#1b2939;--line:#334354;--text:#eef1f3;--muted:#afbdc8;--gold:#dec28e;--green:#6ed6b1;--red:#ff9ca5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px Tahoma,sans-serif;line-height:1.9}main{max-width:1500px;margin:auto;padding:30px 24px}h1{font-size:27px;margin:0}h2{font-size:18px;margin:0 0 16px}p{margin:8px 0 16px}small,.muted{color:var(--muted)}header{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-bottom:22px}a{color:var(--gold)}button,select,input{font:inherit;border:1px solid var(--line);border-radius:9px;padding:8px 13px;background:var(--card);color:var(--text)}button{cursor:pointer}button:hover{border-color:var(--gold)}button[aria-selected=true]{background:var(--gold);color:#172434;border-color:var(--gold)}nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0;position:sticky;top:0;background:var(--bg);z-index:2;border-block:1px solid var(--line)}.filters{display:flex;gap:16px;align-items:end;flex-wrap:wrap;padding:20px 0}.filters label{display:grid;gap:5px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0}.card,.box{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:18px}.card strong{display:block;font-size:25px;font-weight:500;direction:ltr;text-align:left}.card span{color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-block:16px}.box{margin-bottom:16px;min-width:0}canvas{width:100%;height:290px;display:block;direction:ltr}.tip{min-height:28px;text-align:center;font-size:12px;color:var(--gold);direction:ltr}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{padding:13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-weight:500;color:var(--muted)}td.wrap{white-space:normal;min-width:180px;max-width:360px}.positive{color:var(--green)}.negative{color:var(--red)}details summary{cursor:pointer;color:var(--gold)}details p{white-space:pre-wrap;line-height:2.1}.money{direction:ltr;unicode-bidi:isolate}.empty{text-align:center;padding:40px;color:var(--muted)}dialog{max-width:95vw;width:1150px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:12px}dialog::backdrop{background:#000b}dialog img{display:block;width:100%;height:auto;margin-top:10px}dialog article{margin:20px 0}.footer{margin-top:20px;color:var(--muted);font-size:12px}
+@media(max-width:750px){main{padding:18px 12px}.grid{grid-template-columns:1fr}header{display:block}h1{font-size:22px}canvas{height:250px}}
+</style>
+<main>
+<header><div><h1>Alireza Trade Journal</h1><p class="muted" id="period"></p></div><a href="export_deals.csv">Export deals CSV</a></header>
+<nav role="tablist" aria-label="Report sections">
+<button role="tab" data-tab="summary" aria-selected="true">Overview</button><button role="tab" data-tab="profit" aria-selected="false">Profit and loss</button><button role="tab" data-tab="direction" aria-selected="false">Buy and sell</button><button role="tab" data-tab="symbols" aria-selected="false">Symbols</button><button role="tab" data-tab="risk" aria-selected="false">Risk</button>
+</nav>
+<div class="filters"><label>Checklist<select id="profile"><option value="">All</option></select></label><label>Emotions<select id="mood"><option value="">All</option></select></label><label>Symbol<select id="symbol"><option value="">All</option></select></label><span class="muted" id="count"></span></div>
+<p id="reportError" role="alert" class="box negative">Loading report data...</p>
+<noscript><p class="box negative">Enable JavaScript to display tables and charts. The CSV file remains available.</p></noscript>
+<section id="content"></section>
+<p class="footer" id="note"></p><p class="footer"><a href="export_shots.csv">Screenshot index CSV</a> · <a href="deals.csv">Deal journal</a> · <a href="actions.csv">Actions and alerts</a></p>
+</main>
+<dialog id="photos"><button id="closePhotos">Close screenshots</button><div id="photoBody"></div></dialog>
+<script id="reportData" type="application/json">__ALIREZA_DATA__</script>
+<script>
+'use strict';
+(()=>{
+const showError=error=>{const box=document.getElementById('reportError');box.hidden=false;box.textContent='Report could not be displayed. Check the CSV export. Details: '+(error?.message||String(error));};
+window.addEventListener('error',event=>showError(event.error||event.message));
+try{
+const report=JSON.parse(document.getElementById('reportData').textContent);
+if(!report||!Array.isArray(report.positions)||!Array.isArray(report.deals)||!Number.isFinite(report.from)||!Number.isFinite(report.to))throw Error('Invalid report data or date range');
+const el=id=>document.getElementById(id);
+const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+// Broker timestamps are formatted as UTC solely to preserve their wall-clock values.
+const date=(time,short=false)=>new Date(time*1000).toISOString().slice(0,short?10:19).replace('T',' ');
+const color=n=>n>=0?'positive':'negative';
+const palette=['#65c8dd','#dec28e','#8ca8f4','#d69ac5','#6ed6b1','#ffac85','#b1c1ce'];
+let tab='summary',charts=[];
+function unique(values){return [...new Set(values.filter(Boolean))].sort();}
+for(const [id,values] of [['profile',report.positions.map(p=>p.profile)],['symbol',report.positions.map(p=>p.symbol)],['mood',report.positions.flatMap(p=>p.mood.split(',').map(s=>s.trim()))]]){
+ for(const value of unique(values)){const option=document.createElement('option');option.value=value;option.textContent=value;el(id).append(option);}
+}
+el('period').innerHTML='<bdi dir="ltr">'+date(report.from,true)+'</bdi> to <bdi dir="ltr">'+date(report.to,true)+'</bdi> · Broker server time · <bdi dir="ltr">'+escape(report.currency)+'</bdi> · Version <bdi dir="ltr">'+escape(report.version)+'</bdi>';
+el('note').textContent='Profit and costs cover deals within the selected interval. Position status is measured at interval end. Netting additions and reversals share a position ID; see CSV for individual deals. Curves show recorded deal results. Historical floating equity, MAE, MFE and margin load are not available.';
+function selected(){
+ return report.positions.filter(p=>(!el('profile').value||p.profile===el('profile').value)&&
+ (!el('mood').value||p.mood.split(',').map(s=>s.trim()).includes(el('mood').value))&&
+ (!el('symbol').value||p.symbol===el('symbol').value));
+}
+function stat(ps){
+ const closed=ps.filter(p=>!p.open),wins=closed.filter(p=>p.net>0),losses=closed.filter(p=>p.net<0);
+ const net=ps.reduce((s,p)=>s+p.net,0),grossProfit=ps.reduce((s,p)=>s+p.gain,0),grossLoss=ps.reduce((s,p)=>s+p.loss,0);
+ const r=closed.filter(p=>p.risk>0);
+ return {net,closed,wins,losses,grossProfit,grossLoss,pf:grossLoss?grossProfit/grossLoss:null,
+ fees:ps.reduce((s,p)=>s+p.commission+p.fee,0),swap:ps.reduce((s,p)=>s+p.swap,0),
+ winrate:closed.length?100*wins.length/closed.length:null,r:r.length?r.reduce((s,p)=>s+p.net/p.risk,0)/r.length:null};
+}
+function cards(items){return '<div class="cards">'+items.map(([label,value,n])=>'<div class="card"><span>'+escape(label)+'</span><strong class="'+(n===undefined?'':color(n))+'">'+escape(value)+'</strong></div>').join('')+'</div>';}
+function chartBox(id,title){return '<div class="box"><h2>'+escape(title)+'</h2><canvas id="'+id+'"></canvas><div class="tip" id="'+id+'Tip"></div></div>';}
+function table(head,rows){return '<div class="scroll"><table><thead><tr>'+head.map(h=>'<th>'+escape(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';}
+function series(ps,field='net'){
+ const ids=new Set(ps.map(p=>p.id)),deals=report.deals.filter(d=>ids.has(d.position)).sort((a,b)=>a.time-b.time||a.sequence-b.sequence);
+ let sum=0;const points=[{x:report.from,y:0}];
+ for(const d of deals){sum+=d[field]??0;points.push({x:d.time,y:sum});}
+ return points;
+}
+function plot(id,sets,{categorical=false,ylabel=report.currency,percent=false}={}){
+ const canvas=el(id);if(!canvas)return;
+ const paint=()=>{
+ const bounds=canvas.getBoundingClientRect(),dpr=window.devicePixelRatio||1,w=Math.max(320,bounds.width),h=bounds.height;
+ canvas.width=w*dpr;canvas.height=h*dpr;const c=canvas.getContext('2d');c.scale(dpr,dpr);
+ const all=sets.flatMap(s=>s.points),left=76,right=18,columns=Math.max(1,Math.floor((w-left-right)/155)),top=30+Math.max(0,Math.ceil(sets.length/columns)-1)*15,bottom=49,pw=w-left-right,ph=h-top-bottom;
+ const xs=all.map(p=>p.x),ys=all.map(p=>p.y),xmin=Math.min(report.from,...xs),xmax=Math.max(xmin+1,...xs),lo=Math.min(0,...ys),hi=Math.max(0,...ys),range=hi-lo||1;
+ const actualXmin=categorical?0:xmin,actualXmax=categorical?Math.max(1,...xs):xmax;
+ const X=x=>left+(x-actualXmin)/(actualXmax-actualXmin||1)*pw,Y=y=>top+(hi-y)/range*ph;
+ c.font='11px Tahoma';c.fillStyle='#afbdc8';c.textAlign='left';c.fillText(ylabel,left,15);
+ for(let i=0;i<=4;i++){const value=lo+range*i/4,y=Y(value);c.strokeStyle='#344354';c.beginPath();c.moveTo(left,y);c.lineTo(w-right,y);c.stroke();c.textAlign='right';c.fillText(money(value)+(percent?'%':''),left-8,y+4);}
+ const xticks=Math.max(1,Math.min(4,Math.floor(pw/110)));
+ for(let i=0;i<=xticks;i++){const x=actualXmin+(actualXmax-actualXmin)*i/xticks;c.textAlign=i===0?'left':i===xticks?'right':'center';const text=categorical?'':date(x,true);c.fillText(text,X(x),h-23);}
+ c.textAlign='center';c.fillText(categorical?'Symbol / category':'Server date and time',left+pw/2,h-5);
+ sets.forEach((s,index)=>{c.strokeStyle=s.color||palette[index%palette.length];c.lineWidth=2;c.beginPath();s.points.forEach((p,i)=>i?c.lineTo(X(p.x),Y(p.y)):c.moveTo(X(p.x),Y(p.y)));c.stroke();c.textAlign='left';c.fillStyle=c.strokeStyle;c.fillText(s.label,left+(index%columns)*155,26+Math.floor(index/columns)*15);});
+ canvas.onpointermove=e=>{if(!all.length)return;const x=(e.offsetX-left)/pw*(actualXmax-actualXmin)+actualXmin;el(id+'Tip').textContent=sets.map(s=>{const p=s.points.reduce((a,b)=>Math.abs(b.x-x)<Math.abs(a.x-x)?b:a,s.points[0]);return p?s.label+' · '+(p.label||date(p.x))+' · '+money(p.y)+(percent?'%':' '+report.currency):'';}).filter(Boolean).join(' | ');};
+ };
+ paint();charts.push(paint);
+}
+function positionTable(ps){
+ if(!ps.length)return '<p class="empty">No trades match this filter.</p>';
+ return '<div class="box"><h2>Positions and recorded context</h2><div class="scroll"><table id="positions"><thead><tr><th>Position</th><th>Checklist / emotions</th><th>Times and average entry / exit prices</th><th>Interval result</th><th>Context and chart</th></tr></thead><tbody>'+
+ ps.map(p=>'<tr><td>'+escape(p.symbol)+'<br><small>'+escape(p.id)+'</small><br>'+escape(p.direction)+' · '+(p.open?'Open at interval end':'Closed')+'</td>'+
+ '<td class="wrap">'+escape(p.profile)+'<br>'+escape(p.mood)+'</td><td><span class="money">'+date(p.first)+'<br>'+Number(p.entryPrice).toFixed(p.digits||2)+'</span><br>Last exit '+(p.exitTime?'<span class="money">'+date(p.exitTime)+'<br>'+Number(p.exitPrice).toFixed(p.digits||2)+'</span>':'Not recorded')+'</td>'+
+ '<td class="'+color(p.net)+'"><span class="money">'+money(p.net)+' '+escape(report.currency)+'</span><br><small>R '+(p.risk>0?money(p.net/p.risk):'Not recorded')+'</small></td>'+
+ '<td class="wrap"><details><summary>Entry context</summary><p>'+escape(p.context)+'</p></details><details><summary>Exit and management</summary><p>'+escape(p.exitReason)+'</p></details>'+
+ (p.photos.length?'<button data-photo="'+escape(p.id)+'">View charts ('+p.photos.length+')</button>':'<small>No screenshot recorded</small>')+'</td></tr>').join('')+'</tbody></table></div></div>';
+}
+function drawdown(points){let peak=0;return points.map(p=>{peak=Math.max(peak,p.y);return {x:p.x,y:peak-p.y};});}
+function groupRows(ps,key){return unique(ps.map(p=>p[key])).map(label=>{const items=ps.filter(p=>p[key]===label),s=stat(items);return [escape(label),items.length,money(s.net),s.winrate===null?'—':money(s.winrate)+'%',s.pf===null?'—':money(s.pf)];});}
+function update(){
+ const ps=selected(),s=stat(ps);charts=[];el('count').textContent=ps.length+' positions in filter'+(report.unallocated?' · Unallocated account costs '+money(report.unallocated)+' '+report.currency:'');
+ let html='';
+ if(tab==='summary'){
+  html=cards([['Interval net',money(s.net),s.net],['Closed positions',s.closed.length],['Win rate',s.winrate===null?'—':money(s.winrate)+'%'],['Profit factor',s.pf===null?'—':money(s.pf)],['Average R',s.r===null?'Not recorded':money(s.r)],['Trades per week',money(ps.length/Math.max(1,(report.to-report.from+1)/86400)*7)]])+chartBox('curve','Cumulative net of interval deals')+positionTable(ps);
+ }else if(tab==='profit'){
+  html=cards([['Gross profit',money(s.grossProfit),s.grossProfit],['Gross loss',money(-s.grossLoss),-s.grossLoss],['Commission and fees',money(s.fees),s.fees],['Swap',money(s.swap),s.swap]])+
+  chartBox('curve','Cumulative net P/L')+'<div class="box"><h2>Monthly results</h2>'+table(['Month','Net '+report.currency],monthly(ps))+'</div>'+
+  '<div class="box"><h2>Results by entry weekday</h2>'+table(['Day','Position count','Net '+report.currency],weekdays(ps))+'</div>';
+ }else if(tab==='direction'){
+  html=cards([['BUY positions',ps.filter(p=>p.direction==='BUY').length],['SELL positions',ps.filter(p=>p.direction==='SELL').length]])+
+  chartBox('directions','Buy / sell comparison')+'<div class="box">'+table(['Direction','Count','Net','Win rate','Profit factor'],groupRows(ps,'direction'))+'</div>';
+ }else if(tab==='symbols'){
+  html=chartBox('symbolsChart','Cumulative net by symbol')+'<div class="box">'+table(['Symbol','Count','Net '+report.currency,'Win rate','Profit factor'],groupRows(ps,'symbol'))+'</div>';
+ }else{
+  const points=series(ps),dd=drawdown(points),maxdd=Math.max(0,...dd.map(p=>p.y)),nets=s.closed.map(p=>p.net);
+  html=cards([['Recorded net drawdown',money(maxdd)],['Recovery factor',maxdd?money(s.net/maxdd):'—'],['Best trade',nets.length?money(Math.max(...nets)):'—'],['Worst trade',nets.length?money(Math.min(...nets)):'—'],['Average holding time',holdTime(s.closed)],['Longest win streak',streak(s.closed,true)],['Longest loss streak',streak(s.closed,false)]])+
+  chartBox('riskChart','Drawdown from cumulative deal-net peak')+'<div class="box"><h2>Historical risk data</h2><p class="muted">Floating equity, margin load, MAE and MFE were not recorded for this history.</p></div>';
+ }
+ el('content').innerHTML=html;
+ if(tab==='summary'||tab==='profit')plot('curve',[{label:'Net',points:series(ps)}]);
+ if(tab==='direction')plot('directions',['BUY','SELL'].map(label=>({label,points:series(ps.filter(p=>p.direction===label))})));
+ if(tab==='symbols')plot('symbolsChart',unique(ps.map(p=>p.symbol)).map(label=>({label,points:series(ps.filter(p=>p.symbol===label))})));
+ if(tab==='risk')plot('riskChart',[{label:'Recorded drawdown',points:drawdown(series(ps)),color:'#ff9ca5'}]);
+}
+function monthly(ps){const ids=new Set(ps.map(p=>p.id)),map=new Map();for(const d of report.deals.filter(d=>ids.has(d.position))){const key=date(d.time,true).slice(0,7);map.set(key,(map.get(key)||0)+d.net);}return [...map].sort().map(([k,v])=>[k,'<span class="'+color(v)+'">'+money(v)+'</span>']);}
+function weekdays(ps){const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];return names.map((label,i)=>{const a=ps.filter(p=>new Date(p.first*1000).getUTCDay()===i);return [label,a.length,money(stat(a).net)];});}
+function holdTime(ps){if(!ps.length)return '—';const seconds=ps.reduce((s,p)=>s+(p.exitTime-p.first),0)/ps.length;return money(seconds/3600)+' hours';}
+function streak(ps,positive){let best=0,current=0;for(const p of [...ps].sort((a,b)=>a.exitTime-b.exitTime)){current=(positive?p.net>0:p.net<0)?current+1:0;best=Math.max(best,current);}return best;}
+document.querySelectorAll('[data-tab]').forEach(button=>button.onclick=()=>{tab=button.dataset.tab;document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b===button)));update();});
+for(const id of ['profile','mood','symbol'])el(id).onchange=update;
+el('content').onclick=e=>{const button=e.target.closest('[data-photo]');if(!button)return;const p=report.positions.find(p=>p.id===button.dataset.photo);const body=el('photoBody');body.replaceChildren();const h=document.createElement('h2');h.textContent=p.symbol+' · '+p.id+' · M5';body.append(h);for(const photo of p.photos){if(!/^shots\/[A-Za-z0-9_.-]+\.png$/i.test(photo.path)||photo.path.includes('..'))continue;const article=document.createElement('article'),caption=document.createElement('p'),image=document.createElement('img');caption.textContent=photo.label;image.loading='lazy';image.src=photo.path;image.alt=photo.label;article.append(caption,image);body.append(article);}el('photos').showModal();};
+el('closePhotos').onclick=()=>el('photos').close();
+window.addEventListener('resize',()=>charts.forEach(paint=>paint()));
+update();
+document.getElementById('reportError').hidden=true;
+}catch(error){showError(error);}
+})();
+</script></html>

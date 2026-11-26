@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+<title id="title">Alireza — MT5 Trade &amp; Risk Manager</title><desc id="desc">Your rules. A clearer trading workflow. Public preview version 0.3.0.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102036"/><stop offset="1" stop-color="#0b1422"/></linearGradient><linearGradient id="line"><stop stop-color="#3e8b84"/><stop offset="1" stop-color="#6dd8c8"/></linearGradient></defs>
+<rect width="1280" height="300" rx="19" fill="url(#bg)"/>
+<rect x="1" y="1" width="1278" height="298" rx="18" fill="none" stroke="#2a435b"/>
+<path d="M850 55H1222M850 115H1222M850 175H1222M850 235H1222" stroke="#20384e" stroke-width="1"/>
+<g stroke="#284459"><path d="M898 42V254M974 42V254M1050 42V254M1126 42V254M1202 42V254"/></g>
+<g stroke="#6dd8c8" stroke-width="3" fill="#306a64"><path d="M906 142V224M964 110V196M1022 131V225M1080 77V161M1138 98V185M1196 61V144"/><rect x="895" y="167" width="22" height="30" rx="3"/><rect x="953" y="132" width="22" height="40" rx="3"/><rect x="1011" y="160" width="22" height="37" rx="3"/><rect x="1069" y="101" width="22" height="37" rx="3"/><rect x="1127" y="127" width="22" height="31" rx="3"/><rect x="1185" y="83" width="22" height="36" rx="3"/></g>
+<path d="M868 221L927 192L985 175L1043 187L1101 131L1160 145L1219 99" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+<rect x="47" y="40" width="183" height="28" rx="14" fill="#173e37" stroke="#306c5e"/><text x="61" y="59" fill="#9de9d9" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.1">PUBLIC PREVIEW 0.3.0</text>
+<text x="46" y="132" fill="#edf4fb" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="3">ALIREZA<tspan fill="#6dd8c8">.</tspan></text>
+<text x="49" y="172" fill="#c3d2e3" font-family="Segoe UI,Arial,sans-serif" font-size="24">MT5 Trade &amp; Risk Manager</text>
+<text x="49" y="216" fill="#8fb0c4" font-family="Segoe UI,Arial,sans-serif" font-size="18">Your rules. A clearer trading workflow.</text>
+<text x="49" y="258" fill="#6dd8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.4">CUSTOM CHECKLISTS  /  RISK PLANNING  /  EMOTION REVIEW  /  LOCAL JOURNAL</text>
+</svg>

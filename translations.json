@@ -1,0 +1,3374 @@
+{
+  "Bulk close failed": {
+    "en": "Bulk close failed",
+    "fa": "بستن گروهی ناموفق"
+  },
+  "Bulk close submission failed": {
+    "en": "Bulk close submission failed",
+    "fa": "ارسال بستن گروهی ناموفق"
+  },
+  "Closed ": {
+    "en": "Closed ",
+    "fa": "بسته‌شده "
+  },
+  " of ": {
+    "en": " of ",
+    "fa": " از "
+  },
+  " | Remaining ": {
+    "en": " | Remaining ",
+    "fa": " | باقی "
+  },
+  " Remaining ": {
+    "en": " Remaining ",
+    "fa": " باقی "
+  },
+  " | Errors ": {
+    "en": " | Errors ",
+    "fa": " | خطا "
+  },
+  " Errors ": {
+    "en": " Errors ",
+    "fa": " خطا "
+  },
+  " | Unknown results ": {
+    "en": " | Unknown results ",
+    "fa": " | نتیجه نامشخص "
+  },
+  " Unknown results ": {
+    "en": " Unknown results ",
+    "fa": " نتیجه نامشخص "
+  },
+  "; check account history": {
+    "en": "; check account history",
+    "fa": "؛ تاریخچه را بررسی کنید"
+  },
+  "Bulk close result": {
+    "en": "Bulk close result",
+    "fa": "نتیجه بستن گروهی"
+  },
+  "Check connection and trading permissions": {
+    "en": "Check connection and trading permissions",
+    "fa": "اتصال و اجازهٔ معامله را بررسی کنید"
+  },
+  "Bulk close is running in another panel": {
+    "en": "Bulk close is running in another panel",
+    "fa": "بستن گروهی در پنل دیگری در حال انجام است"
+  },
+  "No open positions to close": {
+    "en": "No open positions to close",
+    "fa": "پوزیشن بازی برای بستن وجود ندارد"
+  },
+  "Submitting close requests": {
+    "en": "Submitting close requests",
+    "fa": "در حال ارسال درخواست بستن"
+  },
+  "Live order calculation": {
+    "en": "Live order calculation",
+    "fa": "محاسبه زنده سفارش",
+    "ar": "حساب الأمر المباشر",
+    "zh": "实时订单计算",
+    "fr": "Calcul de l'ordre",
+    "hi": "लाइव ऑर्डर गणना",
+    "es": "Cálculo de la orden"
+  },
+  "Volume": {
+    "en": "Volume",
+    "fa": "حجم",
+    "ar": "الحجم",
+    "zh": "交易量",
+    "fr": "Volume",
+    "hi": "मात्रा",
+    "es": "Volumen"
+  },
+  "Risk": {
+    "en": "Risk",
+    "fa": "ریسک",
+    "ar": "المخاطرة",
+    "zh": "风险",
+    "fr": "Risque",
+    "hi": "जोखिम",
+    "es": "Riesgo"
+  },
+  "Target profit": {
+    "en": "Target profit",
+    "fa": "سود هدف",
+    "ar": "الربح المستهدف",
+    "zh": "目标利润",
+    "fr": "Profit cible",
+    "hi": "लक्षित लाभ",
+    "es": "Beneficio objetivo"
+  },
+  "R multiple": {
+    "en": "R multiple",
+    "fa": "نسبت R",
+    "ar": "مضاعف R",
+    "zh": "R 倍数",
+    "fr": "Multiple R",
+    "hi": "R गुणक",
+    "es": "Múltiplo R"
+  },
+  "Entry: ": {
+    "en": "Entry: ",
+    "fa": "ورود: ",
+    "ar": "الدخول: ",
+    "zh": "入场：",
+    "fr": "Entrée : ",
+    "hi": "प्रवेश: ",
+    "es": "Entrada: "
+  },
+  "Margin: ": {
+    "en": "Margin: ",
+    "fa": "مارجین: ",
+    "ar": "الهامش: ",
+    "zh": "保证金：",
+    "fr": "Marge : ",
+    "hi": "मार्जिन: ",
+    "es": "Margen: "
+  },
+  "No position / before entry": {
+    "en": "No position / before entry",
+    "fa": "بدون پوزیشن / پیش از ورود"
+  },
+  "Position linked to screenshot": {
+    "en": "Position linked to screenshot",
+    "fa": "پوزیشن مرتبط با عکس"
+  },
+  "Scheduled release time has passed": {
+    "en": "Scheduled release time has passed",
+    "fa": "زمان برنامه‌ریزی‌شده گذشته است"
+  },
+  "hours and": {
+    "en": "hours and",
+    "fa": "ساعت و"
+  },
+  "minutes until release": {
+    "en": "minutes until release",
+    "fa": "دقیقه تا خبر"
+  },
+  "Automatic closing is in progress": {
+    "en": "Automatic closing is in progress",
+    "fa": "بستن خودکار در جریان است"
+  },
+  "An exit rule is active on another chart. Try again": {
+    "en": "An exit rule is active on another chart. Try again",
+    "fa": "قانون خروج در چارت دیگری فعال است. دوباره تلاش کنید"
+  },
+  "Profit: zero or positive | Loss: negative number": {
+    "en": "Profit: zero or positive | Loss: negative number",
+    "fa": "سود: صفر یا مثبت | زیان: عدد منفی"
+  },
+  "Profit: zero or positive ": {
+    "en": "Profit: zero or positive ",
+    "fa": "سود: صفر یا مثبت "
+  },
+  " Loss: negative number": {
+    "en": " Loss: negative number",
+    "fa": " زیان: عدد منفی"
+  },
+  "Could not save the exit rule": {
+    "en": "Could not save the exit rule",
+    "fa": "ذخیرهٔ شرط خروج انجام نشد"
+  },
+  "Automatic closing of captured positions completed": {
+    "en": "Automatic closing of captured positions completed",
+    "fa": "بستن خودکار پوزیشن‌های انتخاب‌شده کامل شد"
+  },
+  "Automatic close completed": {
+    "en": "Automatic close completed",
+    "fa": "اتمام بستن خودکار"
+  },
+  "Positions captured when the threshold was reached": {
+    "en": "Positions captured when the threshold was reached",
+    "fa": "پوزیشن‌های ثبت‌شده در لحظه رسیدن به حد"
+  },
+  "Tracking automatic close": {
+    "en": "Tracking automatic close",
+    "fa": "پیگیری بستن خودکار"
+  },
+  "Automatic closing is in progress; try again when finished": {
+    "en": "Automatic closing is in progress; try again when finished",
+    "fa": "بستن خودکار در حال انجام است؛ پس از پایان دوباره اقدام کنید"
+  },
+  "The daily loss threshold has been reached.\nToday's result ": {
+    "en": "The daily loss threshold has been reached.\nToday's result ",
+    "fa": "زیان روزانه به حد تعیین‌شده رسیده است.\nنتیجه امروز "
+  },
+  "\nSubmit this order after acknowledging the warning?": {
+    "en": "\nSubmit this order after acknowledging the warning?",
+    "fa": "\nآیا با آگاهی از این هشدار، سفارش ارسال شود؟"
+  },
+  "First stage accepted; adjust and confirm the remaining stage lines": {
+    "en": "First stage accepted; adjust and confirm the remaining stage lines",
+    "fa": "پله اول ثبت شد؛ خط‌های پله‌های باقی‌مانده را تنظیم و تأیید کنید"
+  },
+  "First order was not fully filled; remaining stages were not submitted": {
+    "en": "First order was not fully filled; remaining stages were not submitted",
+    "fa": "سفارش اول کامل اجرا نشد؛ پله‌های بعدی ارسال نشدند"
+  },
+  "Previous submission result is unknown; check account history": {
+    "en": "Previous submission result is unknown; check account history",
+    "fa": "نتیجه ارسال قبلی نامشخص است؛ تاریخچه را بررسی کنید"
+  },
+  "Create a new preview before a new order; previous confirmation cannot be reused": {
+    "en": "Create a new preview before a new order; previous confirmation cannot be reused",
+    "fa": "برای سفارش تازه، ابتدا نمایش خطوط را بزنید؛ تأیید قبلی تکرار نمی شود"
+  },
+  "Connection or trading permission is unavailable": {
+    "en": "Connection or trading permission is unavailable",
+    "fa": "اتصال یا اجازه معامله برقرار نیست"
+  },
+  "Prices are unavailable": {
+    "en": "Prices are unavailable",
+    "fa": "قیمت در دسترس نیست"
+  },
+  "Price movement changed the stage order type; review and confirm its new label": {
+    "en": "Price movement changed the stage order type; review and confirm its new label",
+    "fa": "با حرکت قیمت، نوع پله تغییر کرد؛ برچسب جدید را بررسی و تأیید کنید"
+  },
+  "Checking stage ": {
+    "en": "Checking stage ",
+    "fa": "بررسی پله "
+  },
+  " | Plan ID=": {
+    "en": " | Plan ID=",
+    "fa": " | شناسه طرح="
+  },
+  " Plan ID=": {
+    "en": " Plan ID=",
+    "fa": " شناسه طرح="
+  },
+  " | Stages=": {
+    "en": " | Stages=",
+    "fa": " | پله ها="
+  },
+  " Stages=": {
+    "en": " Stages=",
+    "fa": " پله ها="
+  },
+  "Starting stage submission": {
+    "en": "Starting stage submission",
+    "fa": "شروع ارسال پله"
+  },
+  "Submission stopped; ": {
+    "en": "Submission stopped; ",
+    "fa": "ارسال متوقف شد؛ "
+  },
+  " stages accepted": {
+    "en": " stages accepted",
+    "fa": " پله پذیرفته شد"
+  },
+  "; last stage result is unknown; check account history": {
+    "en": "; last stage result is unknown; check account history",
+    "fa": "؛ نتیجه پله آخر نامشخص، تاریخچه را بررسی کنید"
+  },
+  "; review remaining stages": {
+    "en": "; review remaining stages",
+    "fa": "؛ پله‌های باقی‌مانده را بررسی کنید"
+  },
+  "; create a new preview for a new plan": {
+    "en": "; create a new preview for a new plan",
+    "fa": "؛ برای طرح تازه دوباره پیش نمایش بسازید"
+  },
+  " | Stage=": {
+    "en": " | Stage=",
+    "fa": " | پله="
+  },
+  " Stage=": {
+    "en": " Stage=",
+    "fa": " پله="
+  },
+  " | Allocation=": {
+    "en": " | Allocation=",
+    "fa": " | سهم="
+  },
+  " Allocation=": {
+    "en": " Allocation=",
+    "fa": " سهم="
+  },
+  " | Entry=": {
+    "en": " | Entry=",
+    "fa": " | ورود="
+  },
+  " Entry=": {
+    "en": " Entry=",
+    "fa": " ورود="
+  },
+  "Stage order accepted": {
+    "en": "Stage order accepted",
+    "fa": "سفارش پله پذیرفته شد"
+  },
+  "Waiting for the first stage to fill at the broker": {
+    "en": "Waiting for the first stage to fill at the broker",
+    "fa": "منتظر اجرای پله اول در بروکر"
+  },
+  "Order ID is unknown; check account history": {
+    "en": "Order ID is unknown; check account history",
+    "fa": "شناسه سفارش نامشخص است؛ تاریخچه را بررسی کنید"
+  },
+  "Stage partially filled; further submission stopped; check account history": {
+    "en": "Stage partially filled; further submission stopped; check account history",
+    "fa": "اجرای جزئی پله؛ ارسال بقیه متوقف شد؛ تاریخچه را بررسی کنید"
+  },
+  " orders accepted | Total volume ": {
+    "en": " orders accepted | Total volume ",
+    "fa": " سفارش پذیرفته شد | مجموع حجم "
+  },
+  " orders accepted ": {
+    "en": " orders accepted ",
+    "fa": " سفارش پذیرفته شد "
+  },
+  " Total volume ": {
+    "en": " Total volume ",
+    "fa": " مجموع حجم "
+  },
+  " | Estimated risk ": {
+    "en": " | Estimated risk ",
+    "fa": " | ریسک برآوردی "
+  },
+  " Estimated risk ": {
+    "en": " Estimated risk ",
+    "fa": " ریسک برآوردی "
+  },
+  "Could not save the screenshot": {
+    "en": "Could not save the screenshot",
+    "fa": "ذخیره تصویر انجام نشد"
+  },
+  "Could not save the journal screenshot copy; will retry": {
+    "en": "Could not save the journal screenshot copy; will retry",
+    "fa": "ذخیره نسخه ژورنال عکس ناموفق بود؛ تلاش دوباره انجام می شود"
+  },
+  "Deal ID": {
+    "en": "Deal ID",
+    "fa": "شناسه اجرا"
+  },
+  "Position ID": {
+    "en": "Position ID",
+    "fa": "شناسه پوزیشن"
+  },
+  "Order ID": {
+    "en": "Order ID",
+    "fa": "شناسه سفارش"
+  },
+  "Server time": {
+    "en": "Server time",
+    "fa": "زمان سرور"
+  },
+  "Symbol": {
+    "en": "Symbol",
+    "fa": "نماد"
+  },
+  "Type": {
+    "en": "Type",
+    "fa": "نوع"
+  },
+  "Entry / exit": {
+    "en": "Entry / exit",
+    "fa": "ورود خروج"
+  },
+  "Execution price": {
+    "en": "Execution price",
+    "fa": "قیمت اجرا"
+  },
+  "Gross profit": {
+    "en": "Gross profit",
+    "fa": "سود ناخالص"
+  },
+  "Commission": {
+    "en": "Commission",
+    "fa": "کمیسیون"
+  },
+  "Swap": {
+    "en": "Swap",
+    "fa": "سواپ"
+  },
+  "Fee": {
+    "en": "Fee",
+    "fa": "کارمزد"
+  },
+  "Deal net": {
+    "en": "Deal net",
+    "fa": "خالص اجرا"
+  },
+  "Reason": {
+    "en": "Reason",
+    "fa": "علت"
+  },
+  "Checklist": {
+    "en": "Checklist",
+    "fa": "چک‌لیست",
+    "ar": "قائمة التحقق",
+    "zh": "检查清单",
+    "fr": "Liste de contrôle",
+    "hi": "जाँच सूची",
+    "es": "Lista de control"
+  },
+  "Emotions": {
+    "en": "Emotions",
+    "fa": "احساسات",
+    "ar": "المشاعر",
+    "zh": "情绪",
+    "fr": "Émotions",
+    "hi": "भावनाएँ",
+    "es": "Emociones"
+  },
+  "Completion": {
+    "en": "Completion",
+    "fa": "امتیاز"
+  },
+  "Planned risk": {
+    "en": "Planned risk",
+    "fa": "ریسک برنامه"
+  },
+  "Screenshot": {
+    "en": "Screenshot",
+    "fa": "تصویر"
+  },
+  "Recorded context": {
+    "en": "Recorded context",
+    "fa": "شرایط ثبت شده"
+  },
+  "Execution SL": {
+    "en": "Execution SL",
+    "fa": "SL اجرا"
+  },
+  "Execution TP": {
+    "en": "Execution TP",
+    "fa": "TP اجرا"
+  },
+  "Entry context not recorded: trade outside the panel or before installation": {
+    "en": "Entry context not recorded: trade outside the panel or before installation",
+    "fa": "اطلاعات شرایط ورود ثبت نشده؛ معامله خارج از پنل یا پیش از نصب"
+  },
+  "Not recorded": {
+    "en": "Not recorded",
+    "fa": "ثبت نشده"
+  },
+  "Manual or legacy": {
+    "en": "Manual or legacy",
+    "fa": "دستی یا قدیمی"
+  },
+  "Select a position first": {
+    "en": "Select a position first",
+    "fa": "ابتدا یک پوزیشن انتخاب کنید"
+  },
+  "Initial context for this position is already recorded and will not be overwritten": {
+    "en": "Initial context for this position is already recorded and will not be overwritten",
+    "fa": "شرایط اولیه این پوزیشن قبلا ثبت شده و بازنویسی نمی شود"
+  },
+  "Post-entry context capture": {
+    "en": "Post-entry context capture",
+    "fa": "ثبت شرایط پس از ورود"
+  },
+  "Post-entry capture at ": {
+    "en": "Post-entry capture at ",
+    "fa": "ثبت پس از ورود در "
+  },
+  "This capture does not replace historical entry context": {
+    "en": "This capture does not replace historical entry context",
+    "fa": "این ثبت جایگزین شرایط تاریخی ورود نیست"
+  },
+  "Current context saved with a post-entry label": {
+    "en": "Current context saved with a post-entry label",
+    "fa": "شرایط فعلی با برچسب ثبت پس از ورود ذخیره شد"
+  },
+  "Tool anchors are recalculated from waves and swings": {
+    "en": "Tool anchors are recalculated from waves and swings",
+    "fa": "نقاط ابزارها دوباره از موج و سوئینگ محاسبه می‌شوند"
+  },
+  "The two anchors need different times and valid prices": {
+    "en": "The two anchors need different times and valid prices",
+    "fa": "دو نقطه باید زمان‌های متفاوت و قیمت معتبر داشته باشند"
+  },
+  "Cached calendar is ready": {
+    "en": "Cached calendar is ready",
+    "fa": "تقویم ذخیره شده آماده است"
+  },
+  "Bundled calendar cache; refresh news to update": {
+    "en": "Bundled calendar cache; refresh news to update",
+    "fa": "نسخه ذخیره شده همراه فایل؛ برای بروزرسانی، دریافت خبر را بزنید"
+  },
+  "Strategy Tester reads only the cached news file": {
+    "en": "Strategy Tester reads only the cached news file",
+    "fa": "در تستر، فقط فایل خبر ذخیره شده خوانده می شود"
+  },
+  "Wait a few seconds before retrying": {
+    "en": "Wait a few seconds before retrying",
+    "fa": "برای تلاش دوباره چند ثانیه صبر کنید"
+  },
+  "Next refresh in ": {
+    "en": "Next refresh in ",
+    "fa": "دریافت بعدی تا "
+  },
+  " minutes": {
+    "en": " minutes",
+    "fa": " دقیقه دیگر"
+  },
+  "; showing cached data": {
+    "en": "; showing cached data",
+    "fa": "؛ نسخه ذخیره شده نمایش داده می شود"
+  },
+  "; no data received yet": {
+    "en": "; no data received yet",
+    "fa": "؛ هنوز داده ای دریافت نشده"
+  },
+  "Error 4014: MetaTrader denied the connection; see the setup instructions below": {
+    "en": "Error 4014: MetaTrader denied the connection; see the setup instructions below",
+    "fa": "خطای 4014: متاتریدر اجازه اتصال نداده است؛ راهنمای فعال سازی پایین آمده است"
+  },
+  "News server timed out (5202); the download will be retried": {
+    "en": "News server timed out (5202); the download will be retried",
+    "fa": "سرور خبر در زمان مقرر پاسخ نداد (5202)؛ دریافت دوباره انجام می شود"
+  },
+  "Could not connect to the news source; error ": {
+    "en": "Could not connect to the news source; error ",
+    "fa": "اتصال به منبع خبر برقرار نشد؛ کد "
+  },
+  " was recorded in the Experts tab": {
+    "en": " was recorded in the Experts tab",
+    "fa": " در تب Experts ثبت شد"
+  },
+  "News server HTTP response ": {
+    "en": "News server HTTP response ",
+    "fa": "پاسخ سرور خبر HTTP "
+  },
+  "; refresh rate limit": {
+    "en": "; refresh rate limit",
+    "fa": "؛ محدودیت تعداد دریافت"
+  },
+  "Invalid calendar response; previous data retained": {
+    "en": "Invalid calendar response; previous data retained",
+    "fa": "پاسخ معتبر تقویم دریافت نشد؛ اطلاعات قبلی حفظ شد"
+  },
+  "Downloaded from Forex Factory | ": {
+    "en": "Downloaded from Forex Factory | ",
+    "fa": "دریافت موفق از Forex Factory | "
+  },
+  "Downloaded from Forex Factory ": {
+    "en": "Downloaded from Forex Factory ",
+    "fa": "دریافت موفق از Forex Factory "
+  },
+  " news events": {
+    "en": " news events",
+    "fa": " خبر"
+  },
+  "Download news": {
+    "en": "Download news",
+    "fa": "دریافت اخبار",
+    "ar": "تنزيل الأخبار",
+    "zh": "下载新闻",
+    "fr": "Télécharger les actualités",
+    "hi": "समाचार डाउनलोड करें",
+    "es": "Descargar noticias"
+  },
+  " events": {
+    "en": " events",
+    "fa": " رویداد"
+  },
+  "Upcoming news: ": {
+    "en": "Upcoming news: ",
+    "fa": "خبر نزدیک: "
+  },
+  "Sydney": {
+    "en": "Sydney",
+    "fa": "سیدنی"
+  },
+  "Tokyo": {
+    "en": "Tokyo",
+    "fa": "توکیو"
+  },
+  "London": {
+    "en": "London",
+    "fa": "لندن"
+  },
+  "New York": {
+    "en": "New York",
+    "fa": "نیویورک"
+  },
+  ", ": {
+    "en": ", ",
+    "fa": "، "
+  },
+  "Outside displayed sessions": {
+    "en": "Outside displayed sessions",
+    "fa": "خارج از سشن های نمایشی"
+  },
+  "Actual: no eligible release to check": {
+    "en": "Actual: no eligible release to check",
+    "fa": "Actual: خبر قابل بررسی وجود ندارد"
+  },
+  "Actual: MetaTrader is disconnected": {
+    "en": "Actual: MetaTrader is disconnected",
+    "fa": "Actual: اتصال متاتریدر برقرار نیست"
+  },
+  "Actual: server time is not ready": {
+    "en": "Actual: server time is not ready",
+    "fa": "Actual: زمان سرور آماده نیست"
+  },
+  "Actual: server time offset is invalid": {
+    "en": "Actual: server time offset is invalid",
+    "fa": "Actual: اختلاف ساعت سرور معتبر نیست"
+  },
+  "Not released yet": {
+    "en": "Not released yet",
+    "fa": "هنوز منتشر نشده"
+  },
+  "Waiting for source result": {
+    "en": "Waiting for source result",
+    "fa": "در انتظار نتیجه منبع"
+  },
+  "Actual: future releases are not published yet": {
+    "en": "Actual: future releases are not published yet",
+    "fa": "Actual: خبرهای آینده هنوز منتشر نشده‌اند"
+  },
+  "Actual: cached results are ready": {
+    "en": "Actual: cached results are ready",
+    "fa": "Actual: نتیجه‌های ذخیره‌شده آماده‌اند"
+  },
+  "Actual: MT5 retrieval failed; error ": {
+    "en": "Actual: MT5 retrieval failed; error ",
+    "fa": "Actual: دریافت از MT5 ناموفق؛ کد "
+  },
+  "Cached result has a newer revision": {
+    "en": "Cached result has a newer revision",
+    "fa": "نتیجه ذخیره‌شده نسخه جدیدتری دارد"
+  },
+  "Result updated": {
+    "en": "Result updated",
+    "fa": "نتیجه به‌روز شد"
+  },
+  "Source has not provided a result yet": {
+    "en": "Source has not provided a result yet",
+    "fa": "منبع هنوز نتیجه نداده"
+  },
+  "Ambiguous result; verify with the source": {
+    "en": "Ambiguous result; verify with the source",
+    "fa": "نتیجه مبهم؛ بررسی منبع لازم است"
+  },
+  "No matching indicator found at the source": {
+    "en": "No matching indicator found at the source",
+    "fa": "شاخص همسان در منبع پیدا نشد"
+  },
+  "Actual: updated ": {
+    "en": "Actual: updated ",
+    "fa": "Actual: به‌روز "
+  },
+  " | Waiting for source ": {
+    "en": " | Waiting for source ",
+    "fa": " | منتظر منبع "
+  },
+  " Waiting for source ": {
+    "en": " Waiting for source ",
+    "fa": " منتظر منبع "
+  },
+  " | Unmatched ": {
+    "en": " | Unmatched ",
+    "fa": " | بدون تطبیق "
+  },
+  " Unmatched ": {
+    "en": " Unmatched ",
+    "fa": " بدون تطبیق "
+  },
+  "Today": {
+    "en": "Today",
+    "fa": "امروز",
+    "ar": "اليوم",
+    "zh": "今天",
+    "fr": "Aujourd'hui",
+    "hi": "आज",
+    "es": "Hoy"
+  },
+  "Next day": {
+    "en": "Next day",
+    "fa": "روز بعد",
+    "ar": "اليوم التالي",
+    "zh": "次日",
+    "fr": "Jour suivant",
+    "hi": "अगला दिन",
+    "es": "Día siguiente"
+  },
+  "Previous day": {
+    "en": "Previous day",
+    "fa": "روز قبل",
+    "ar": "اليوم السابق",
+    "zh": "前一日",
+    "fr": "Jour précédent",
+    "hi": "पिछला दिन",
+    "es": "Día anterior"
+  },
+  "Selected day": {
+    "en": "Selected day",
+    "fa": "روز انتخابی",
+    "ar": "اليوم المحدد",
+    "zh": "所选日期",
+    "fr": "Jour choisi",
+    "hi": "चयनित दिन",
+    "es": "Día seleccionado"
+  },
+  "Actual: waiting for result check": {
+    "en": "Actual: waiting for result check",
+    "fa": "Actual: در انتظار بررسی نتیجه"
+  },
+  "Ambiguous result": {
+    "en": "Ambiguous result",
+    "fa": "نتیجه مبهم"
+  },
+  "Quick order - ": {
+    "en": "Quick order - ",
+    "fa": "سفارش سریع — "
+  },
+  "Stop loss": {
+    "en": "Stop loss",
+    "fa": "حد ضرر",
+    "ar": "وقف الخسارة",
+    "zh": "止损",
+    "fr": "Stop-loss",
+    "hi": "स्टॉप लॉस",
+    "es": "Stop loss"
+  },
+  "Recent swing|ATR x 1.5": {
+    "en": "Recent swing|ATR x 1.5",
+    "fa": "کف یا سقف اخیر|ATR × 1.5"
+  },
+  "Recent swing": {
+    "en": "Recent swing",
+    "fa": "کف یا سقف اخیر",
+    "ar": "القمة أو القاع الأخير",
+    "zh": "最近摆动高低点",
+    "fr": "Dernier pivot",
+    "hi": "हाल का स्विंग",
+    "es": "Último giro"
+  },
+  "ATR x 1.5": {
+    "en": "ATR x 1.5",
+    "fa": "ATR × 1.5"
+  },
+  "Stop buffer in points": {
+    "en": "Stop buffer in points",
+    "fa": "بافر استاپ به پوینت"
+  },
+  "Reward / risk": {
+    "en": "Reward / risk",
+    "fa": "سود به ریسک",
+    "ar": "العائد إلى المخاطرة",
+    "zh": "盈亏比",
+    "fr": "Rendement / risque",
+    "hi": "लाभ / जोखिम",
+    "es": "Beneficio / riesgo"
+  },
+  "Close positions": {
+    "en": "Close positions",
+    "fa": "بستن پوزیشن‌ها",
+    "ar": "إغلاق الصفقات",
+    "zh": "平仓",
+    "fr": "Fermer les positions",
+    "hi": "पोज़िशन बंद करें",
+    "es": "Cerrar posiciones"
+  },
+  "Close all open account positions": {
+    "en": "Close all open account positions",
+    "fa": "بستن همه پوزیشن‌های حساب",
+    "ar": "إغلاق جميع صفقات الحساب",
+    "zh": "平掉账户全部持仓",
+    "fr": "Fermer toutes les positions du compte",
+    "hi": "खाते की सभी खुली पोज़िशन बंद करें",
+    "es": "Cerrar todas las posiciones de la cuenta"
+  },
+  "Close all positions for this symbol - ": {
+    "en": "Close all positions for this symbol - ",
+    "fa": "بستن همه پوزیشن‌های این نماد — "
+  },
+  "Automatically close open account positions": {
+    "en": "Automatically close open account positions",
+    "fa": "بستن خودکار پوزیشن‌های باز حساب"
+  },
+  "Open net: ": {
+    "en": "Open net: ",
+    "fa": "خالص باز: ",
+    "ar": "صافي المفتوح: ",
+    "zh": "浮动净值：",
+    "fr": "Net ouvert : ",
+    "hi": "खुला शुद्ध: ",
+    "es": "Neto abierto: "
+  },
+  "Close at profit": {
+    "en": "Close at profit",
+    "fa": "بستن در سود",
+    "ar": "إغلاق عند الربح",
+    "zh": "达到盈利时平仓",
+    "fr": "Fermer au profit",
+    "hi": "लाभ पर बंद करें",
+    "es": "Cerrar con beneficio"
+  },
+  "Zero = estimated break-even": {
+    "en": "Zero = estimated break-even",
+    "fa": "صفر = بدون ریسک"
+  },
+  "Close at loss": {
+    "en": "Close at loss",
+    "fa": "بستن در زیان",
+    "ar": "إغلاق عند الخسارة",
+    "zh": "达到亏损时平仓",
+    "fr": "Fermer à la perte",
+    "hi": "नुकसान पर बंद करें",
+    "es": "Cerrar con pérdida"
+  },
+  "Use a negative number": {
+    "en": "Use a negative number",
+    "fa": "عدد منفی وارد کنید",
+    "ar": "أدخل رقما سالبا",
+    "zh": "请输入负数",
+    "fr": "Saisissez un nombre négatif",
+    "hi": "ऋणात्मक संख्या दें",
+    "es": "Introduce un número negativo"
+  },
+  "Confirm": {
+    "en": "Confirm",
+    "fa": "تأیید",
+    "ar": "تأكيد",
+    "zh": "确认",
+    "fr": "Confirmer",
+    "hi": "पुष्टि",
+    "es": "Confirmar"
+  },
+  "Awaiting confirmation": {
+    "en": "Awaiting confirmation",
+    "fa": "در انتظار تأیید",
+    "ar": "بانتظار التأكيد",
+    "zh": "等待确认",
+    "fr": "En attente de confirmation",
+    "hi": "पुष्टि की प्रतीक्षा",
+    "es": "Pendiente de confirmación"
+  },
+  "Saved": {
+    "en": "Saved",
+    "fa": "ذخیره شد",
+    "ar": "تم الحفظ",
+    "zh": "已保存",
+    "fr": "Enregistré",
+    "hi": "सहेजा गया",
+    "es": "Guardado"
+  },
+  "Tracking position closure | ": {
+    "en": "Tracking position closure | ",
+    "fa": "در حال پیگیری بستن پوزیشن‌ها | "
+  },
+  "Tracking position closure ": {
+    "en": "Tracking position closure ",
+    "fa": "در حال پیگیری بستن پوزیشن‌ها "
+  },
+  "I checked quick-order history": {
+    "en": "I checked quick-order history",
+    "fa": "تاریخچه سفارش سریع را بررسی کردم"
+  },
+  "Order risk (%)": {
+    "en": "Order risk (%)",
+    "fa": "ریسک سفارش (٪)",
+    "ar": "مخاطرة الأمر (%)",
+    "zh": "订单风险 (%)",
+    "fr": "Risque de l'ordre (%)",
+    "hi": "ऑर्डर जोखिम (%)",
+    "es": "Riesgo de orden (%)"
+  },
+  "Risk amount": {
+    "en": "Risk amount",
+    "fa": "مبلغ ریسک",
+    "ar": "مبلغ المخاطرة",
+    "zh": "风险金额",
+    "fr": "Montant du risque",
+    "hi": "जोखिम राशि",
+    "es": "Importe de riesgo"
+  },
+  "Total volume (lots)": {
+    "en": "Total volume (lots)",
+    "fa": "حجم کل (لات)",
+    "ar": "الحجم الكلي (عقود)",
+    "zh": "总手数",
+    "fr": "Volume total (lots)",
+    "hi": "कुल मात्रा (लॉट)",
+    "es": "Volumen total (lotes)"
+  },
+  "Remaining stage preview": {
+    "en": "Remaining stage preview",
+    "fa": "پیش‌نمایش پله‌های باقی‌مانده"
+  },
+  "Adjust entry, stop and target lines on the chart.": {
+    "en": "Adjust entry, stop and target lines on the chart.",
+    "fa": "خط‌های ورود، حد ضرر و هدف را روی چارت تنظیم کنید."
+  },
+  "Stage buffer (points)": {
+    "en": "Stage buffer (points)",
+    "fa": "بافر پله‌ها (پوینت)"
+  },
+  "Stage ": {
+    "en": "Stage ",
+    "fa": "پله "
+  },
+  "Selected stage volume": {
+    "en": "Selected stage volume",
+    "fa": "حجم انتخابی پله"
+  },
+  "Stage risk allocation ": {
+    "en": "Stage risk allocation ",
+    "fa": "سهم ریسک پله "
+  },
+  "I checked history; finish this preview": {
+    "en": "I checked history; finish this preview",
+    "fa": "تاریخچه را بررسی کردم؛ پایان این پیش‌نمایش"
+  },
+  "Submit remaining stages": {
+    "en": "Submit remaining stages",
+    "fa": "ثبت پله‌های باقی‌مانده"
+  },
+  "Cancel remaining stage preview": {
+    "en": "Cancel remaining stage preview",
+    "fa": "لغو پیش‌نمایش پله‌های باقی‌مانده"
+  },
+  "New order - ": {
+    "en": "New order - ",
+    "fa": "سفارش جدید — "
+  },
+  "Order accepted by broker; waiting for the first stage to fill": {
+    "en": "Order accepted by broker; waiting for the first stage to fill",
+    "fa": "سفارش به بروکر رسید؛ در انتظار اجرای پله اول"
+  },
+  "Discard remaining stage preview": {
+    "en": "Discard remaining stage preview",
+    "fa": "کنار گذاشتن پیش‌نمایش پله‌های بعدی"
+  },
+  "Direction": {
+    "en": "Direction",
+    "fa": "جهت",
+    "ar": "الاتجاه",
+    "zh": "方向",
+    "fr": "Direction",
+    "hi": "दिशा",
+    "es": "Dirección"
+  },
+  "BUY|SELL": {
+    "en": "BUY|SELL",
+    "fa": "خرید BUY|فروش SELL"
+  },
+  "BUY": {
+    "en": "BUY",
+    "fa": "خرید"
+  },
+  "SELL": {
+    "en": "SELL",
+    "fa": "فروش"
+  },
+  "Order type": {
+    "en": "Order type",
+    "fa": "نوع سفارش",
+    "ar": "نوع الأمر",
+    "zh": "订单类型",
+    "fr": "Type d'ordre",
+    "hi": "ऑर्डर प्रकार",
+    "es": "Tipo de orden"
+  },
+  "Market|Limit|Stop": {
+    "en": "Market|Limit|Stop",
+    "fa": "مارکت|لیمیت|استاپ"
+  },
+  "Market": {
+    "en": "Market",
+    "fa": "مارکت",
+    "ar": "السوق",
+    "zh": "市价",
+    "fr": "Marché",
+    "hi": "मार्केट",
+    "es": "Mercado"
+  },
+  "Limit": {
+    "en": "Limit",
+    "fa": "لیمیت",
+    "ar": "محدد",
+    "zh": "限价",
+    "fr": "Limite",
+    "hi": "लिमिट",
+    "es": "Límite"
+  },
+  "Stop": {
+    "en": "Stop",
+    "fa": "استاپ",
+    "ar": "إيقاف",
+    "zh": "止损触发",
+    "fr": "Stop",
+    "hi": "स्टॉप",
+    "es": "Stop"
+  },
+  "Staged entry": {
+    "en": "Staged entry",
+    "fa": "ورود پله‌ای",
+    "ar": "دخول مرحلي",
+    "zh": "分批入场",
+    "fr": "Entrée par étapes",
+    "hi": "चरणबद्ध प्रवेश",
+    "es": "Entrada por etapas"
+  },
+  "One stage|Two stages|Three stages": {
+    "en": "One stage|Two stages|Three stages",
+    "fa": "یک پله|دو پله|سه پله"
+  },
+  "One stage": {
+    "en": "One stage",
+    "fa": "یک پله",
+    "ar": "مرحلة واحدة",
+    "zh": "一阶段",
+    "fr": "Une étape",
+    "hi": "एक चरण",
+    "es": "Una etapa"
+  },
+  "Two stages": {
+    "en": "Two stages",
+    "fa": "دو پله",
+    "ar": "مرحلتان",
+    "zh": "两阶段",
+    "fr": "Deux étapes",
+    "hi": "दो चरण",
+    "es": "Dos etapas"
+  },
+  "Three stages": {
+    "en": "Three stages",
+    "fa": "سه پله",
+    "ar": "ثلاث مراحل",
+    "zh": "三阶段",
+    "fr": "Trois étapes",
+    "hi": "तीन चरण",
+    "es": "Tres etapas"
+  },
+  "Risk model": {
+    "en": "Risk model",
+    "fa": "مدل ریسک",
+    "ar": "نموذج المخاطرة",
+    "zh": "风险模型",
+    "fr": "Modèle de risque",
+    "hi": "जोखिम मॉडल",
+    "es": "Modelo de riesgo"
+  },
+  "Percent|Fixed cash|Fixed lots": {
+    "en": "Percent|Fixed cash|Fixed lots",
+    "fa": "درصد|مبلغ ثابت|لات ثابت"
+  },
+  "Percent": {
+    "en": "Percent",
+    "fa": "درصد",
+    "ar": "نسبة مئوية",
+    "zh": "百分比",
+    "fr": "Pourcentage",
+    "hi": "प्रतिशत",
+    "es": "Porcentaje"
+  },
+  "Fixed cash": {
+    "en": "Fixed cash",
+    "fa": "مبلغ ثابت",
+    "ar": "مبلغ ثابت",
+    "zh": "固定金额",
+    "fr": "Montant fixe",
+    "hi": "निश्चित राशि",
+    "es": "Importe fijo"
+  },
+  "Fixed lots": {
+    "en": "Fixed lots",
+    "fa": "لات ثابت",
+    "ar": "عقود ثابتة",
+    "zh": "固定手数",
+    "fr": "Lots fixes",
+    "hi": "निश्चित लॉट",
+    "es": "Lotes fijos"
+  },
+  "Maximum daily loss": {
+    "en": "Maximum daily loss",
+    "fa": "حداکثر زیان روزانه",
+    "ar": "الخسارة اليومية القصوى",
+    "zh": "每日最大亏损",
+    "fr": "Perte journalière maximale",
+    "hi": "अधिकतम दैनिक नुकसान",
+    "es": "Pérdida diaria máxima"
+  },
+  "Entry price": {
+    "en": "Entry price",
+    "fa": "قیمت ورود",
+    "ar": "سعر الدخول",
+    "zh": "入场价格",
+    "fr": "Prix d'entrée",
+    "hi": "प्रवेश मूल्य",
+    "es": "Precio de entrada"
+  },
+  "Base stop loss": {
+    "en": "Base stop loss",
+    "fa": "حد ضرر پایه",
+    "ar": "وقف الخسارة الأساسي",
+    "zh": "基础止损",
+    "fr": "Stop-loss de base",
+    "hi": "मूल स्टॉप लॉस",
+    "es": "Stop loss base"
+  },
+  "Stop buffer (points)": {
+    "en": "Stop buffer (points)",
+    "fa": "بافر استاپ (پوینت)",
+    "ar": "هامش الوقف (نقاط)",
+    "zh": "止损缓冲（点）",
+    "fr": "Marge du stop (points)",
+    "hi": "स्टॉप बफ़र (पॉइंट)",
+    "es": "Margen de stop (puntos)"
+  },
+  "Final stop: ": {
+    "en": "Final stop: ",
+    "fa": "استاپ نهایی: ",
+    "ar": "الوقف النهائي: ",
+    "zh": "最终止损：",
+    "fr": "Stop final : ",
+    "hi": "अंतिम स्टॉप: ",
+    "es": "Stop final: "
+  },
+  "Final distance (points)": {
+    "en": "Final distance (points)",
+    "fa": "فاصله نهایی (پوینت)",
+    "ar": "المسافة النهائية (نقاط)",
+    "zh": "最终距离（点）",
+    "fr": "Distance finale (points)",
+    "hi": "अंतिम दूरी (पॉइंट)",
+    "es": "Distancia final (puntos)"
+  },
+  "Pick on chart S": {
+    "en": "Pick on chart S",
+    "fa": "روی چارت S"
+  },
+  "Take profit": {
+    "en": "Take profit",
+    "fa": "حد سود",
+    "ar": "جني الربح",
+    "zh": "止盈",
+    "fr": "Take-profit",
+    "hi": "टेक प्रॉफ़िट",
+    "es": "Take profit"
+  },
+  "Take-profit method": {
+    "en": "Take-profit method",
+    "fa": "روش حد سود",
+    "ar": "طريقة جني الربح",
+    "zh": "止盈方式",
+    "fr": "Méthode de take-profit",
+    "hi": "टेक प्रॉफ़िट विधि",
+    "es": "Método de take profit"
+  },
+  "Manual|Fixed reward / risk": {
+    "en": "Manual|Fixed reward / risk",
+    "fa": "دستی|ریسک به ریوارد ثابت"
+  },
+  "Manual": {
+    "en": "Manual",
+    "fa": "دستی",
+    "ar": "يدوي",
+    "zh": "手动",
+    "fr": "Manuel",
+    "hi": "मैनुअल",
+    "es": "Manual"
+  },
+  "Fixed reward / risk": {
+    "en": "Fixed reward / risk",
+    "fa": "نسبت ثابت سود به ریسک",
+    "ar": "عائد إلى مخاطرة ثابت",
+    "zh": "固定盈亏比",
+    "fr": "Rendement / risque fixe",
+    "hi": "निश्चित लाभ / जोखिम",
+    "es": "Beneficio / riesgo fijo"
+  },
+  "Target distance (points)": {
+    "en": "Target distance (points)",
+    "fa": "فاصله هدف (پوینت)",
+    "ar": "مسافة الهدف (نقاط)",
+    "zh": "目标距离（点）",
+    "fr": "Distance cible (points)",
+    "hi": "लक्ष्य दूरी (पॉइंट)",
+    "es": "Distancia objetivo (puntos)"
+  },
+  "Pick target on chart T": {
+    "en": "Pick target on chart T",
+    "fa": "تعیین هدف روی چارت T"
+  },
+  "Target / risk ratio": {
+    "en": "Target / risk ratio",
+    "fa": "نسبت هدف به ریسک",
+    "ar": "نسبة الهدف إلى المخاطرة",
+    "zh": "目标风险比",
+    "fr": "Ratio cible / risque",
+    "hi": "लक्ष्य / जोखिम अनुपात",
+    "es": "Relación objetivo / riesgo"
+  },
+  "Configured cost estimate is included": {
+    "en": "Configured cost estimate is included",
+    "fa": "برآورد هزینه تنظیم شده در محاسبه لحاظ شده"
+  },
+  "Fees unknown; configure the cost estimate in Settings": {
+    "en": "Fees unknown; configure the cost estimate in Settings",
+    "fa": "کارمزد نامشخص؛ تنظیم برآورد هزینه در چرخ دنده"
+  },
+  "Warning: this order exceeds the selected total open gold-volume threshold": {
+    "en": "Warning: this order exceeds the selected total open gold-volume threshold",
+    "fa": "هشدار: با این سفارش مجموع حجم باز طلا از سقف انتخابی بیشتر می شود"
+  },
+  "Review and submit order": {
+    "en": "Review and submit order",
+    "fa": "بررسی و ارسال سفارش",
+    "ar": "مراجعة وإرسال الأمر",
+    "zh": "检查并提交订单",
+    "fr": "Vérifier et envoyer l'ordre",
+    "hi": "ऑर्डर जाँचें और भेजें",
+    "es": "Revisar y enviar orden"
+  },
+  "Checklist reminders are advisory; review your conditions before submission": {
+    "en": "Checklist reminders are advisory; review your conditions before submission",
+    "fa": "چک لیست فقط هشدار می دهد؛ پیش از ارسال شرایط را مرور کنید"
+  },
+  "Warning: today's entries reached the configured reminder threshold": {
+    "en": "Warning: today's entries reached the configured reminder threshold",
+    "fa": "هشدار: تعداد ورودهای امروز به سقف هشدار انتخابی رسیده است"
+  },
+  " lots | Risk ": {
+    "en": " lots | Risk ",
+    "fa": " لات | ریسک "
+  },
+  " lots ": {
+    "en": " lots ",
+    "fa": " لات "
+  },
+  " Risk ": {
+    "en": " Risk ",
+    "fa": " ریسک "
+  },
+  "Preview order": {
+    "en": "Preview order",
+    "fa": "پیش‌نمایش سفارش",
+    "ar": "معاينة الأمر",
+    "zh": "预览订单",
+    "fr": "Prévisualiser l'ordre",
+    "hi": "ऑर्डर पूर्वावलोकन",
+    "es": "Vista previa de orden"
+  },
+  "Previous submission result is unknown; check account history before any new order": {
+    "en": "Previous submission result is unknown; check account history before any new order",
+    "fa": "نتیجه ارسال قبلی نامشخص است؛ قبل از هر سفارش تازه تاریخچه حساب را بررسی کنید"
+  },
+  "I checked history; unlock preparation": {
+    "en": "I checked history; unlock preparation",
+    "fa": "تاریخچه را بررسی کردم؛ بازکردن قفل آماده سازی"
+  },
+  "Previous confirmation consumed; create a preview for a new entry": {
+    "en": "Previous confirmation consumed; create a preview for a new entry",
+    "fa": "تأیید قبلی مصرف شد؛ برای ورود تازه پیش نمایش بسازید"
+  },
+  "Reverse direction": {
+    "en": "Reverse direction",
+    "fa": "معکوس کردن جهت",
+    "ar": "عكس الاتجاه",
+    "zh": "反转方向",
+    "fr": "Inverser la direction",
+    "hi": "दिशा बदलें",
+    "es": "Invertir dirección"
+  },
+  "Cancel preview": {
+    "en": "Cancel preview",
+    "fa": "لغو پیش‌نمایش",
+    "ar": "إلغاء المعاينة",
+    "zh": "取消预览",
+    "fr": "Annuler l'aperçu",
+    "hi": "पूर्वावलोकन रद्द करें",
+    "es": "Cancelar vista previa"
+  },
+  "Confirm with daily-loss warning": {
+    "en": "Confirm with daily-loss warning",
+    "fa": "تأیید با هشدار زیان روزانه",
+    "ar": "تأكيد مع تنبيه الخسارة اليومية",
+    "zh": "确认并知悉每日亏损提醒",
+    "fr": "Confirmer avec alerte de perte",
+    "hi": "दैनिक नुकसान चेतावनी सहित पुष्टि",
+    "es": "Confirmar con aviso de pérdida diaria"
+  },
+  "Confirm and submit BUY": {
+    "en": "Confirm and submit BUY",
+    "fa": "تأیید و ثبت خرید",
+    "ar": "تأكيد وإرسال شراء",
+    "zh": "确认并提交买单",
+    "fr": "Confirmer l'achat",
+    "hi": "खरीद की पुष्टि करें",
+    "es": "Confirmar compra"
+  },
+  "Confirm and submit SELL": {
+    "en": "Confirm and submit SELL",
+    "fa": "تأیید و ثبت فروش",
+    "ar": "تأكيد وإرسال بيع",
+    "zh": "确认并提交卖单",
+    "fr": "Confirmer la vente",
+    "hi": "बिक्री की पुष्टि करें",
+    "es": "Confirmar venta"
+  },
+  "Cancel remaining pending stages in the last group - ": {
+    "en": "Cancel remaining pending stages in the last group - ",
+    "fa": "لغو همه پله‌های معلق آخرین مجموعه — "
+  },
+  "Reset lines": {
+    "en": "Reset lines",
+    "fa": "بازنشانی خطوط",
+    "ar": "إعادة ضبط الخطوط",
+    "zh": "重置线条",
+    "fr": "Réinitialiser les lignes",
+    "hi": "रेखाएँ रीसेट करें",
+    "es": "Restablecer líneas"
+  },
+  "Pending order details #": {
+    "en": "Pending order details #",
+    "fa": "جزئیات سفارش معلق #"
+  },
+  "Entry ": {
+    "en": "Entry ",
+    "fa": "ورود "
+  },
+  "Expiry: ": {
+    "en": "Expiry: ",
+    "fa": "انقضا: "
+  },
+  "No expiry": {
+    "en": "No expiry",
+    "fa": "بدون تاریخ انقضا"
+  },
+  "Limit price: ": {
+    "en": "Limit price: ",
+    "fa": "قیمت لیمیت: "
+  },
+  "Cancel this pending order #": {
+    "en": "Cancel this pending order #",
+    "fa": "لغو همین سفارش معلق #"
+  },
+  "Account pending orders": {
+    "en": "Account pending orders",
+    "fa": "سفارش‌های معلق حساب",
+    "ar": "أوامر الحساب المعلقة",
+    "zh": "账户挂单",
+    "fr": "Ordres en attente du compte",
+    "hi": "खाते के लंबित ऑर्डर",
+    "es": "Órdenes pendientes de la cuenta"
+  },
+  "Cancel pending order #": {
+    "en": "Cancel pending order #",
+    "fa": "لغو سفارش معلق #"
+  },
+  "Select a position to manage": {
+    "en": "Select a position to manage",
+    "fa": "پوزیشنی برای مدیریت انتخاب کنید"
+  },
+  "Manage position ": {
+    "en": "Manage position ",
+    "fa": "مدیریت پوزیشن "
+  },
+  "Stop management": {
+    "en": "Stop management",
+    "fa": "مدیریت استاپ",
+    "ar": "إدارة الوقف",
+    "zh": "止损管理",
+    "fr": "Gestion du stop",
+    "hi": "स्टॉप प्रबंधन",
+    "es": "Gestión del stop"
+  },
+  "Fixed|R-step|ATR trailing|Swing trailing": {
+    "en": "Fixed|R-step|ATR trailing|Swing trailing",
+    "fa": "ثابت|پلکانی R|تریلینگ ATR|تریلینگ کف و سقف"
+  },
+  "Fixed": {
+    "en": "Fixed",
+    "fa": "ثابت",
+    "ar": "ثابت",
+    "zh": "固定",
+    "fr": "Fixe",
+    "hi": "निश्चित",
+    "es": "Fijo"
+  },
+  "R-step": {
+    "en": "R-step",
+    "fa": "پلکانی R",
+    "ar": "خطوات R",
+    "zh": "R 阶梯",
+    "fr": "Paliers R",
+    "hi": "R चरण",
+    "es": "Escalones R"
+  },
+  "ATR trailing": {
+    "en": "ATR trailing",
+    "fa": "تریلینگ ATR",
+    "ar": "تتبع ATR",
+    "zh": "ATR 跟踪止损",
+    "fr": "Suivi ATR",
+    "hi": "ATR ट्रेलिंग",
+    "es": "Trailing ATR"
+  },
+  "Swing trailing": {
+    "en": "Swing trailing",
+    "fa": "تریلینگ کف و سقف",
+    "ar": "تتبع القمم والقيعان",
+    "zh": "摆动跟踪止损",
+    "fr": "Suivi des pivots",
+    "hi": "स्विंग ट्रेलिंग",
+    "es": "Trailing por giros"
+  },
+  "Management timeframe for this position": {
+    "en": "Management timeframe for this position",
+    "fa": "تایم مدیریت این پوزیشن"
+  },
+  "Apply stop management": {
+    "en": "Apply stop management",
+    "fa": "اعمال مدیریت استاپ",
+    "ar": "تطبيق إدارة الوقف",
+    "zh": "应用止损管理",
+    "fr": "Appliquer la gestion du stop",
+    "hi": "स्टॉप प्रबंधन लागू करें",
+    "es": "Aplicar gestión del stop"
+  },
+  "Swing": {
+    "en": "Swing",
+    "fa": "کف و سقف"
+  },
+  "Recorded: ": {
+    "en": "Recorded: ",
+    "fa": "ثبت شده: "
+  },
+  "Stop remains fixed": {
+    "en": "Stop remains fixed",
+    "fa": "استاپ ثابت است"
+  },
+  "Settings recorded; waiting for activation conditions": {
+    "en": "Settings recorded; waiting for activation conditions",
+    "fa": "تنظیم ثبت شد؛ در انتظار شرایط شروع"
+  },
+  "Break-even with cost coverage": {
+    "en": "Break-even with cost coverage",
+    "fa": "ریسک فری با پوشش هزینه"
+  },
+  "Confirm to apply the model and timeframe to this position; stops are never loosened": {
+    "en": "Confirm to apply the model and timeframe to this position; stops are never loosened",
+    "fa": "مدل و تایم با دکمه تأیید روی همین پوزیشن ثبت می شوند؛ استاپ عقب نمی رود"
+  },
+  "Exit alert - closed M5 candle": {
+    "en": "Exit alert - closed M5 candle",
+    "fa": "هشدار خروج — کندل بسته پنج دقیقه"
+  },
+  "Capture current context for manual position": {
+    "en": "Capture current context for manual position",
+    "fa": "ثبت شرایط فعلی برای پوزیشن دستی"
+  },
+  "Position screenshot": {
+    "en": "Position screenshot",
+    "fa": "اسکرین شات پوزیشن"
+  },
+  "Close selected position": {
+    "en": "Close selected position",
+    "fa": "بستن پوزیشن منتخب",
+    "ar": "إغلاق الصفقة المحددة",
+    "zh": "平掉选定持仓",
+    "fr": "Fermer la position sélectionnée",
+    "hi": "चयनित पोज़िशन बंद करें",
+    "es": "Cerrar posición seleccionada"
+  },
+  "Account open positions": {
+    "en": "Account open positions",
+    "fa": "پوزیشن‌های باز حساب",
+    "ar": "صفقات الحساب المفتوحة",
+    "zh": "账户持仓",
+    "fr": "Positions du compte",
+    "hi": "खाते की खुली पोज़िशन",
+    "es": "Posiciones de la cuenta"
+  },
+  "No open positions": {
+    "en": "No open positions",
+    "fa": "پوزیشن بازی وجود ندارد",
+    "ar": "لا توجد صفقات مفتوحة",
+    "zh": "无持仓",
+    "fr": "Aucune position ouverte",
+    "hi": "कोई खुली पोज़िशन नहीं",
+    "es": "No hay posiciones abiertas"
+  },
+  "Quick order": {
+    "en": "Quick order",
+    "fa": "سفارش سریع",
+    "ar": "أمر سريع",
+    "zh": "快速下单",
+    "fr": "Ordre rapide",
+    "hi": "त्वरित ऑर्डर",
+    "es": "Orden rápida"
+  },
+  "New order": {
+    "en": "New order",
+    "fa": "سفارش جدید",
+    "ar": "أمر جديد",
+    "zh": "新建订单",
+    "fr": "Nouvel ordre",
+    "hi": "नया ऑर्डर",
+    "es": "Nueva orden"
+  },
+  "Open and pending": {
+    "en": "Open and pending",
+    "fa": "باز و معلق",
+    "ar": "مفتوحة ومعلقة",
+    "zh": "持仓与挂单",
+    "fr": "Positions et ordres",
+    "hi": "खुले और लंबित",
+    "es": "Abiertas y pendientes"
+  },
+  "Market sessions": {
+    "en": "Market sessions",
+    "fa": "سشن‌های بازار",
+    "ar": "جلسات السوق",
+    "zh": "交易时段",
+    "fr": "Sessions de marché",
+    "hi": "बाज़ार सत्र",
+    "es": "Sesiones de mercado"
+  },
+  "Active: ": {
+    "en": "Active: ",
+    "fa": "فعال: "
+  },
+  "Forex Factory economic calendar": {
+    "en": "Forex Factory economic calendar",
+    "fa": "تقویم اقتصادی Forex Factory"
+  },
+  "Impact filter": {
+    "en": "Impact filter",
+    "fa": "فیلتر اهمیت",
+    "ar": "تصفية الأهمية",
+    "zh": "重要性筛选",
+    "fr": "Filtre d'importance",
+    "hi": "प्रभाव फ़िल्टर",
+    "es": "Filtro de impacto"
+  },
+  "High only|High and medium": {
+    "en": "High only|High and medium",
+    "fa": "فقط قرمز|قرمز و نارنجی"
+  },
+  "High only": {
+    "en": "High only",
+    "fa": "فقط مهم",
+    "ar": "مرتفعة فقط",
+    "zh": "仅高影响",
+    "fr": "Élevée seulement",
+    "hi": "केवल उच्च",
+    "es": "Solo alto"
+  },
+  "High and medium": {
+    "en": "High and medium",
+    "fa": "مهم و متوسط",
+    "ar": "مرتفعة ومتوسطة",
+    "zh": "高和中影响",
+    "fr": "Élevée et moyenne",
+    "hi": "उच्च और मध्यम",
+    "es": "Alto y medio"
+  },
+  "Only currencies for the current symbol": {
+    "en": "Only currencies for the current symbol",
+    "fa": "فقط ارزهای نماد فعلی"
+  },
+  "Last download: ": {
+    "en": "Last download: ",
+    "fa": "آخرین دریافت: "
+  },
+  "News connection is not permitted in MetaTrader. Add this address to the allowlist:": {
+    "en": "News connection is not permitted in MetaTrader. Add this address to the allowlist:",
+    "fa": "مجوز دریافت خبر در متاتریدر فعال نیست. این آدرس را به فهرست مجاز اضافه کنید:"
+  },
+  "Tools > Options > Expert Advisors: enable Allow WebRequest and add the address above.": {
+    "en": "Tools > Options > Expert Advisors: enable Allow WebRequest and add the address above.",
+    "fa": "Tools > Options > Expert Advisors سپس Allow WebRequest را فعال کنید و آدرس بالا را اضافه کنید."
+  },
+  "Queued for download...": {
+    "en": "Queued for download...",
+    "fa": "در صف دریافت…"
+  },
+  "Refresh news and actuals": {
+    "en": "Refresh news and actuals",
+    "fa": "به‌روزرسانی اخبار و نتایج",
+    "ar": "تحديث الأخبار والنتائج",
+    "zh": "刷新新闻和实际值",
+    "fr": "Actualiser les annonces et résultats",
+    "hi": "समाचार और नतीजे अपडेट करें",
+    "es": "Actualizar noticias y resultados"
+  },
+  "Actual: refresh to check the result": {
+    "en": "Actual: refresh to check the result",
+    "fa": "Actual: برای بررسی نتیجه، به‌روزرسانی را بزنید"
+  },
+  "Last Actual check: ": {
+    "en": "Last Actual check: ",
+    "fa": "آخرین بررسی Actual: "
+  },
+  "Actual: not checked yet": {
+    "en": "Actual: not checked yet",
+    "fa": "Actual: هنوز بررسی نشده"
+  },
+  "No events for this day with the current filter": {
+    "en": "No events for this day with the current filter",
+    "fa": "با این فیلتر خبری برای این روز نیست"
+  },
+  "This day is not downloaded or is outside weekly coverage": {
+    "en": "This day is not downloaded or is outside weekly coverage",
+    "fa": "اطلاعات این روز دریافت نشده یا خارج از پوشش هفته است"
+  },
+  "The feed covers one week; missing data does not mean no news": {
+    "en": "The feed covers one week; missing data does not mean no news",
+    "fa": "پوشش منبع هفتگی است؛ نبود داده را بدون خبر فرض نکنید"
+  },
+  "Alireza trade journal": {
+    "en": "Alireza trade journal",
+    "fa": "ژورنال علیرضا"
+  },
+  "Trades are read from account history. Entry context is captured when an order is submitted.": {
+    "en": "Trades are read from account history. Entry context is captured when an order is submitted.",
+    "fa": "معاملات از تاریخچه حساب خوانده می‌شوند. شرایط ورود هر سفارش، هنگام ارسال ثبت می‌شود."
+  },
+  "Report start date": {
+    "en": "Report start date",
+    "fa": "تاریخ شروع گزارش",
+    "ar": "بداية التقرير",
+    "zh": "报告开始日期",
+    "fr": "Date de début",
+    "hi": "रिपोर्ट आरंभ तिथि",
+    "es": "Fecha inicial del informe"
+  },
+  "Report end date": {
+    "en": "Report end date",
+    "fa": "تاریخ پایان گزارش",
+    "ar": "نهاية التقرير",
+    "zh": "报告结束日期",
+    "fr": "Date de fin",
+    "hi": "रिपोर्ट अंत तिथि",
+    "es": "Fecha final del informe"
+  },
+  "Always end the report today": {
+    "en": "Always end the report today",
+    "fa": "پایان گزارش همیشه امروز",
+    "ar": "إنهاء التقرير اليوم دائما",
+    "zh": "报告始终截至今天",
+    "fr": "Toujours terminer aujourd'hui",
+    "hi": "रिपोर्ट हमेशा आज तक",
+    "es": "Finalizar siempre hoy"
+  },
+  "Generate HTML and CSV report": {
+    "en": "Generate HTML and CSV report",
+    "fa": "ساخت گزارش HTML و CSV",
+    "ar": "إنشاء تقرير HTML وCSV",
+    "zh": "生成 HTML 和 CSV 报告",
+    "fr": "Générer le rapport HTML et CSV",
+    "hi": "HTML और CSV रिपोर्ट बनाएँ",
+    "es": "Generar informe HTML y CSV"
+  },
+  "Open report folder": {
+    "en": "Open report folder",
+    "fa": "بازکردن پوشه گزارش",
+    "ar": "فتح مجلد التقرير",
+    "zh": "打开报告文件夹",
+    "fr": "Ouvrir le dossier du rapport",
+    "hi": "रिपोर्ट फ़ोल्डर खोलें",
+    "es": "Abrir carpeta del informe"
+  },
+  "Last report path": {
+    "en": "Last report path",
+    "fa": "مسیر آخرین گزارش",
+    "ar": "مسار آخر تقرير",
+    "zh": "最近报告路径",
+    "fr": "Chemin du dernier rapport",
+    "hi": "पिछली रिपोर्ट का पथ",
+    "es": "Ruta del último informe"
+  },
+  "Screenshot and notes": {
+    "en": "Screenshot and notes",
+    "fa": "تصویر و یادداشت",
+    "ar": "صورة وملاحظات",
+    "zh": "截图和备注",
+    "fr": "Capture et notes",
+    "hi": "स्क्रीनशॉट और नोट्स",
+    "es": "Captura y notas"
+  },
+  "Screenshot and note": {
+    "en": "Screenshot and note",
+    "fa": "عکس و یادداشت"
+  },
+  "Last screenshot: ": {
+    "en": "Last screenshot: ",
+    "fa": "عکس آخر: "
+  },
+  "Link screenshot to position": {
+    "en": "Link screenshot to position",
+    "fa": "پیوند تصویر به پوزیشن",
+    "ar": "ربط الصورة بالصفقة",
+    "zh": "将截图关联至持仓",
+    "fr": "Associer la capture à la position",
+    "hi": "स्क्रीनशॉट को पोज़िशन से जोड़ें",
+    "es": "Vincular captura a posición"
+  },
+  "Position ": {
+    "en": "Position ",
+    "fa": "پوزیشن "
+  },
+  "Order ": {
+    "en": "Order ",
+    "fa": "سفارش "
+  },
+  "Unlinked": {
+    "en": "Unlinked",
+    "fa": "بدون پیوند"
+  },
+  "Output: MetaTrader > File > Open Shared Data Folder > Files > AlirezaPublic": {
+    "en": "Output: MetaTrader > File > Open Shared Data Folder > Files > AlirezaPublic",
+    "fa": "مسیر خروجی: متاتریدر ← File ← Open Shared Data Folder ← Files ← Alireza"
+  },
+  "Account folder: ": {
+    "en": "Account folder: ",
+    "fa": "پوشه حساب: "
+  },
+  "Latest account deals": {
+    "en": "Latest account deals",
+    "fa": "آخرین اجراهای ثبت شده در حساب"
+  },
+  "Color theme": {
+    "en": "Color theme",
+    "fa": "تم رنگی",
+    "ar": "ألوان الواجهة",
+    "zh": "配色主题",
+    "fr": "Thème",
+    "hi": "रंग थीम",
+    "es": "Tema de color"
+  },
+  "Navy and teal|Charcoal and blue|Navy and gold|Light and green|Teal and gold|Light gray and blue|Black and copper|Classic blue|Sand|Gray": {
+    "en": "Navy and teal|Charcoal and blue|Navy and gold|Light and green|Teal and gold|Light gray and blue|Black and copper|Classic blue|Sand|Gray",
+    "fa": "سرمه‌ای و فیروزه‌ای|ذغالی و آبی|سرمه‌ای و طلایی شامپاینی|روشن و سبز|کله‌غازی و طلایی|طوسی روشن و آبی نفتی|مشکی و مسی|آبی کلاسیک|Sand|Gray"
+  },
+  "Navy and teal": {
+    "en": "Navy and teal",
+    "fa": "سرمه‌ای و فیروزه‌ای"
+  },
+  "Charcoal and blue": {
+    "en": "Charcoal and blue",
+    "fa": "ذغالی و آبی"
+  },
+  "Navy and gold": {
+    "en": "Navy and gold",
+    "fa": "سرمه‌ای و طلایی شامپاینی"
+  },
+  "Light and green": {
+    "en": "Light and green",
+    "fa": "روشن و سبز"
+  },
+  "Teal and gold": {
+    "en": "Teal and gold",
+    "fa": "کله‌غازی و طلایی"
+  },
+  "Light gray and blue": {
+    "en": "Light gray and blue",
+    "fa": "طوسی روشن و آبی نفتی"
+  },
+  "Black and copper": {
+    "en": "Black and copper",
+    "fa": "مشکی و مسی"
+  },
+  "Classic blue": {
+    "en": "Classic blue",
+    "fa": "آبی کلاسیک"
+  },
+  "Sand": {
+    "en": "Sand",
+    "fa": "Sand"
+  },
+  "Gray": {
+    "en": "Gray",
+    "fa": "Gray"
+  },
+  "Font": {
+    "en": "Font",
+    "fa": "فونت",
+    "ar": "الخط",
+    "zh": "字体",
+    "fr": "Police",
+    "hi": "फ़ॉन्ट",
+    "es": "Fuente"
+  },
+  "Extra screenshot folder": {
+    "en": "Extra screenshot folder",
+    "fa": "پوشه اضافی عکس"
+  },
+  "Subfolder inside Common Files for an additional screenshot copy.": {
+    "en": "Subfolder inside Common Files for an additional screenshot copy.",
+    "fa": "زیرپوشه در Common Files برای ذخیره نسخه اضافی عکس."
+  },
+  "Font size": {
+    "en": "Font size",
+    "fa": "اندازه فونت",
+    "ar": "حجم الخط",
+    "zh": "字号",
+    "fr": "Taille de police",
+    "hi": "फ़ॉन्ट आकार",
+    "es": "Tamaño de fuente"
+  },
+  "Completion reminder threshold": {
+    "en": "Completion reminder threshold",
+    "fa": "آستانه یادآوری تکمیل",
+    "ar": "حد تذكير الإكمال",
+    "zh": "完成度提醒阈值",
+    "fr": "Seuil de rappel de complétion",
+    "hi": "पूर्णता चेतावनी सीमा",
+    "es": "Umbral de aviso de completado"
+  },
+  "Gold-volume reminder (lots)": {
+    "en": "Gold-volume reminder (lots)",
+    "fa": "سقف هشدار طلا (لات)"
+  },
+  "Entry-count reminder (0 = off)": {
+    "en": "Entry-count reminder (0 = off)",
+    "fa": "هشدار تعداد ورود (۰ = خاموش)"
+  },
+  "Pip size (0 = automatic)": {
+    "en": "Pip size (0 = automatic)",
+    "fa": "اندازه پیپ (۰ = خودکار)"
+  },
+  "Estimated exit fee / lot": {
+    "en": "Estimated exit fee / lot",
+    "fa": "کارمزد خروج / لات"
+  },
+  "Break-even buffer (points)": {
+    "en": "Break-even buffer (points)",
+    "fa": "بافر ریسک‌فری (پوینت)"
+  },
+  "Stage allocations - each group must total 100%": {
+    "en": "Stage allocations - each group must total 100%",
+    "fa": "سهم پله‌ها · جمع هر گروه ۱۰۰٪"
+  },
+  "Two stages - allocation 1 (%)": {
+    "en": "Two stages - allocation 1 (%)",
+    "fa": "دو پله · سهم ۱ (٪)"
+  },
+  "Two stages - allocation 2 (%)": {
+    "en": "Two stages - allocation 2 (%)",
+    "fa": "دو پله · سهم ۲ (٪)"
+  },
+  "Three stages - allocation ": {
+    "en": "Three stages - allocation ",
+    "fa": "سه پله · سهم "
+  },
+  " (%)": {
+    "en": " (%)",
+    "fa": " (٪)"
+  },
+  "Stage distance (price)": {
+    "en": "Stage distance (price)",
+    "fa": "فاصله پله (قیمت)"
+  },
+  "Zero distance: gold 5 price units, FX 50 pips. Risk is split across stages.": {
+    "en": "Zero distance: gold 5 price units, FX 50 pips. Risk is split across stages.",
+    "fa": "فاصله صفر: طلا ۵ واحد، ارزها ۵۰ پیپ. ریسک بین پله‌ها تقسیم می‌شود."
+  },
+  "Break-even margin (account currency)": {
+    "en": "Break-even margin (account currency)",
+    "fa": "حاشیه ریسک‌فری (ارز حساب)"
+  },
+  "Zero buffer: gold 0.20 price units, FX 2 pips. Break-even is an estimate.": {
+    "en": "Zero buffer: gold 0.20 price units, FX 2 pips. Break-even is an estimate.",
+    "fa": "بافر صفر: طلا ۰٫۲۰ واحد، ارزها ۲ پیپ. حاشیه ریسک‌فری برآوردی است."
+  },
+  "RSI exit-alert settings": {
+    "en": "RSI exit-alert settings",
+    "fa": "تنظیمات هشدار خروج RSI"
+  },
+  "RSI period": {
+    "en": "RSI period",
+    "fa": "دوره RSI"
+  },
+  "RSI moving-average period": {
+    "en": "RSI moving-average period",
+    "fa": "دوره میانگین RSI"
+  },
+  "RSI reverse-cross alert - M5": {
+    "en": "RSI reverse-cross alert - M5",
+    "fa": "هشدار شکست معکوس RSI · M5"
+  },
+  "Automatic entry and exit screenshots - M5": {
+    "en": "Automatic entry and exit screenshots - M5",
+    "fa": "عکس ورود و خروج · M5"
+  },
+  "UTC offset (hours)": {
+    "en": "UTC offset (hours)",
+    "fa": "اختلاف ساعت UTC",
+    "ar": "فرق UTC (ساعات)",
+    "zh": "UTC 时差（小时）",
+    "fr": "Décalage UTC (heures)",
+    "hi": "UTC अंतर (घंटे)",
+    "es": "Desfase UTC (horas)"
+  },
+  "News alert (minutes)": {
+    "en": "News alert (minutes)",
+    "fa": "هشدار خبر (دقیقه)",
+    "ar": "تنبيه الخبر (دقائق)",
+    "zh": "新闻提醒（分钟）",
+    "fr": "Alerte actualité (minutes)",
+    "hi": "समाचार चेतावनी (मिनट)",
+    "es": "Aviso de noticias (minutos)"
+  },
+  "News alerts enabled": {
+    "en": "News alerts enabled",
+    "fa": "هشدار اخبار فعال",
+    "ar": "تنبيهات الأخبار مفعلة",
+    "zh": "已启用新闻提醒",
+    "fr": "Alertes activées",
+    "hi": "समाचार चेतावनी चालू",
+    "es": "Avisos de noticias activados"
+  },
+  "Daily net includes today's closed results and open account P/L; zero disables the threshold": {
+    "en": "Daily net includes today's closed results and open account P/L; zero disables the threshold",
+    "fa": "حد روزانه از نتیجه بسته شده امروز و سود و زیان باز کل حساب محاسبه می شود؛ صفر خاموش است"
+  },
+  "Stop-management settings": {
+    "en": "Stop-management settings",
+    "fa": "تنظیمات مدیریت استاپ",
+    "ar": "إعدادات إدارة الوقف",
+    "zh": "止损管理设置",
+    "fr": "Paramètres de gestion du stop",
+    "hi": "स्टॉप प्रबंधन सेटिंग्स",
+    "es": "Configuración del stop"
+  },
+  "ATR and swing timeframe": {
+    "en": "ATR and swing timeframe",
+    "fa": "تایم فریم ATR و کف و سقف"
+  },
+  "ATR period": {
+    "en": "ATR period",
+    "fa": "دوره ATR",
+    "ar": "فترة ATR",
+    "zh": "ATR 周期",
+    "fr": "Période ATR",
+    "hi": "ATR अवधि",
+    "es": "Período ATR"
+  },
+  "ATR multiplier": {
+    "en": "ATR multiplier",
+    "fa": "ضریب ATR",
+    "ar": "مضاعف ATR",
+    "zh": "ATR 倍数",
+    "fr": "Multiplicateur ATR",
+    "hi": "ATR गुणक",
+    "es": "Multiplicador ATR"
+  },
+  "Trailing start (R)": {
+    "en": "Trailing start (R)",
+    "fa": "شروع تریلینگ (R)",
+    "ar": "بداية التتبع (R)",
+    "zh": "跟踪起点 (R)",
+    "fr": "Début du suivi (R)",
+    "hi": "ट्रेलिंग आरंभ (R)",
+    "es": "Inicio del trailing (R)"
+  },
+  "Trailing step (R)": {
+    "en": "Trailing step (R)",
+    "fa": "گام تریلینگ (R)",
+    "ar": "خطوة التتبع (R)",
+    "zh": "跟踪步长 (R)",
+    "fr": "Pas du suivi (R)",
+    "hi": "ट्रेलिंग चरण (R)",
+    "es": "Paso del trailing (R)"
+  },
+  "Trailing distance (R)": {
+    "en": "Trailing distance (R)",
+    "fa": "فاصله تریلینگ (R)",
+    "ar": "مسافة التتبع (R)",
+    "zh": "跟踪距离 (R)",
+    "fr": "Distance du suivi (R)",
+    "hi": "ट्रेलिंग दूरी (R)",
+    "es": "Distancia del trailing (R)"
+  },
+  "Bars before swing": {
+    "en": "Bars before swing",
+    "fa": "کندل پیش از سوئینگ",
+    "ar": "شموع قبل المحور",
+    "zh": "摆动点前 K 线数",
+    "fr": "Bougies avant pivot",
+    "hi": "स्विंग से पहले कैंडल",
+    "es": "Velas antes del giro"
+  },
+  "Bars after swing": {
+    "en": "Bars after swing",
+    "fa": "کندل پس از سوئینگ",
+    "ar": "شموع بعد المحور",
+    "zh": "摆动点后 K 线数",
+    "fr": "Bougies après pivot",
+    "hi": "स्विंग के बाद कैंडल",
+    "es": "Velas después del giro"
+  },
+  "Swing buffer (points)": {
+    "en": "Swing buffer (points)",
+    "fa": "بافر سوئینگ (پوینت)",
+    "ar": "هامش المحور (نقاط)",
+    "zh": "摆动缓冲（点）",
+    "fr": "Marge du pivot (points)",
+    "hi": "स्विंग बफ़र (पॉइंट)",
+    "es": "Margen de giro (puntos)"
+  },
+  "Update ATR and swing trailing on a new candle": {
+    "en": "Update ATR and swing trailing on a new candle",
+    "fa": "تریلینگ ATR و سوئینگ با کندل جدید"
+  },
+  "Without recoverable initial risk, manually enabled ATR and swing management wait for profit; R-step remains unavailable": {
+    "en": "Without recoverable initial risk, manually enabled ATR and swing management wait for profit; R-step remains unavailable",
+    "fa": "برای پوزیشن بدون ریسک اولیه قابل بازیابی، ATR و کف و سقف با فعال سازی دستی و ورود به سود شروع می شوند؛ پلکانی غیرفعال می ماند"
+  },
+  "Trading-tool settings": {
+    "en": "Trading-tool settings",
+    "fa": "تنظیمات ابزار معامله",
+    "ar": "إعدادات أدوات التداول",
+    "zh": "交易工具设置",
+    "fr": "Paramètres des outils",
+    "hi": "ट्रेडिंग उपकरण सेटिंग्स",
+    "es": "Configuración de herramientas"
+  },
+  "Save and return": {
+    "en": "Save and return",
+    "fa": "ذخیره و بازگشت",
+    "ar": "حفظ وعودة",
+    "zh": "保存并返回",
+    "fr": "Enregistrer et revenir",
+    "hi": "सहेजें और लौटें",
+    "es": "Guardar y volver"
+  },
+  "Settings": {
+    "en": "Settings",
+    "fa": "تنظیمات",
+    "ar": "الإعدادات",
+    "zh": "设置",
+    "fr": "Paramètres",
+    "hi": "सेटिंग्स",
+    "es": "Configuración"
+  },
+  "Today's net: ": {
+    "en": "Today's net: ",
+    "fa": "خالص امروز: ",
+    "ar": "صافي اليوم: ",
+    "zh": "今日净收益：",
+    "fr": "Net du jour : ",
+    "hi": "आज का शुद्ध: ",
+    "es": "Neto de hoy: "
+  },
+  " | Entries: ": {
+    "en": " | Entries: ",
+    "fa": " | ورود: ",
+    "ar": " | دخول: ",
+    "zh": " | 入场：",
+    "fr": " | Entrées : ",
+    "hi": " | प्रवेश: ",
+    "es": " | Entradas: "
+  },
+  " Entries: ": {
+    "en": " Entries: ",
+    "fa": "  ورود: "
+  },
+  " | Open: ": {
+    "en": " | Open: ",
+    "fa": " | باز: ",
+    "ar": " | مفتوحة: ",
+    "zh": " | 持仓：",
+    "fr": " | Ouvertes : ",
+    "hi": " | खुली: ",
+    "es": " | Abiertas: "
+  },
+  " Open: ": {
+    "en": " Open: ",
+    "fa": "  باز: "
+  },
+  "Daily-loss threshold reached - acknowledge new entries": {
+    "en": "Daily-loss threshold reached - acknowledge new entries",
+    "fa": "حد زیان رسید · ورود با تأیید"
+  },
+  "Daily loss: ": {
+    "en": "Daily loss: ",
+    "fa": "حد زیان روزانه: "
+  },
+  " | Risk: ": {
+    "en": " | Risk: ",
+    "fa": "   |   ریسک: "
+  },
+  " Risk: ": {
+    "en": " Risk: ",
+    "fa": "   ریسک: "
+  },
+  "%": {
+    "en": "%",
+    "fa": "٪"
+  },
+  "Daily-loss threshold disabled": {
+    "en": "Daily-loss threshold disabled",
+    "fa": "حد زیان روزانه خاموش",
+    "ar": "حد الخسارة اليومية متوقف",
+    "zh": "每日亏损阈值已关闭",
+    "fr": "Seuil de perte désactivé",
+    "hi": "दैनिक नुकसान सीमा बंद",
+    "es": "Límite diario desactivado"
+  },
+  "Trading": {
+    "en": "Trading",
+    "fa": "معامله",
+    "ar": "التداول",
+    "zh": "交易",
+    "fr": "Trading",
+    "hi": "ट्रेडिंग",
+    "es": "Operaciones"
+  },
+  "News": {
+    "en": "News",
+    "fa": "اخبار",
+    "ar": "الأخبار",
+    "zh": "新闻",
+    "fr": "Actualités",
+    "hi": "समाचार",
+    "es": "Noticias"
+  },
+  "Journal": {
+    "en": "Journal",
+    "fa": "ژورنال",
+    "ar": "السجل",
+    "zh": "交易日志",
+    "fr": "Journal",
+    "hi": "जर्नल",
+    "es": "Diario"
+  },
+  "Trading tools": {
+    "en": "Trading tools",
+    "fa": "ابزار معامله",
+    "ar": "أدوات التداول",
+    "zh": "交易工具",
+    "fr": "Outils de trading",
+    "hi": "ट्रेडिंग उपकरण",
+    "es": "Herramientas"
+  },
+  "Click the chart to set ": {
+    "en": "Click the chart to set ",
+    "fa": "برای تعیین "
+  },
+  " on the chart": {
+    "en": " on the chart",
+    "fa": " روی چارت کلیک کنید"
+  },
+  "Emotion reminders are advisory and recorded; review your risk carefully": {
+    "en": "Emotion reminders are advisory and recorded; review your risk carefully",
+    "fa": "احساسات فقط هشدار و ثبت است؛ حجم را با احتیاط انتخاب کنید"
+  },
+  "Select the desired point on the chart": {
+    "en": "Select the desired point on the chart",
+    "fa": "نقطه موردنظر را روی چارت انتخاب کنید"
+  },
+  "Insufficient ATR data": {
+    "en": "Insufficient ATR data",
+    "fa": "داده ATR کافی نیست"
+  },
+  "No confirmed swing found in the available data": {
+    "en": "No confirmed swing found in the available data",
+    "fa": "کف یا سقف تأییدشده در داده موجود پیدا نشد"
+  },
+  "Preview cleared; submitted orders remain unchanged": {
+    "en": "Preview cleared; submitted orders remain unchanged",
+    "fa": "پیش نمایش پاک شد؛ سفارش ثبت شده تغییری نکرد"
+  },
+  "Previous result unknown; check account history first": {
+    "en": "Previous result unknown; check account history first",
+    "fa": "نتیجه ارسال قبلی نامشخص است؛ ابتدا تاریخچه را بررسی کنید"
+  },
+  "Unlocked; create a new preview before a new order": {
+    "en": "Unlocked; create a new preview before a new order",
+    "fa": "قفل باز شد؛ برای سفارش تازه پیش نمایش جدید بسازید"
+  },
+  "Checklist capture": {
+    "en": "Checklist capture",
+    "fa": "ثبت چک لیست"
+  },
+  "Screenshot and checklist": {
+    "en": "Screenshot and checklist",
+    "fa": "تصویر و چک لیست"
+  },
+  " | Screenshot=": {
+    "en": " | Screenshot=",
+    "fa": " | تصویر="
+  },
+  " Screenshot=": {
+    "en": " Screenshot=",
+    "fa": " تصویر="
+  },
+  " | Waiting for file save": {
+    "en": " | Waiting for file save",
+    "fa": " | در انتظار ذخیره فایل"
+  },
+  " Waiting for file save": {
+    "en": " Waiting for file save",
+    "fa": " در انتظار ذخیره فایل"
+  },
+  "Manual screenshot-to-position link": {
+    "en": "Manual screenshot-to-position link",
+    "fa": "پیوند دستی عکس به پوزیشن"
+  },
+  "Waiting for news download...": {
+    "en": "Waiting for news download...",
+    "fa": "در انتظار دریافت اخبار…"
+  },
+  "Invalid report end date": {
+    "en": "Invalid report end date",
+    "fa": "تاریخ پایان معتبر نیست"
+  },
+  "Invalid date": {
+    "en": "Invalid date",
+    "fa": "تاریخ معتبر نیست"
+  },
+  "Enter a valid number": {
+    "en": "Enter a valid number",
+    "fa": "عدد معتبر وارد کنید"
+  },
+  "Negative values are not allowed": {
+    "en": "Negative values are not allowed",
+    "fa": "مقدار منفی مجاز نیست"
+  },
+  "Buffer cannot be changed right now": {
+    "en": "Buffer cannot be changed right now",
+    "fa": "بافر فعلاً قابل تغییر نیست"
+  },
+  "The number must be positive": {
+    "en": "The number must be positive",
+    "fa": "عدد باید مثبت باشد"
+  },
+  "Volume must match the symbol's lot step": {
+    "en": "Volume must match the symbol's lot step",
+    "fa": "حجم را مطابق گام لات نماد وارد کنید"
+  },
+  "Daily-loss threshold changed": {
+    "en": "Daily-loss threshold changed",
+    "fa": "تغییر حد روزانه"
+  },
+  "Risk must be positive; percentage cannot exceed 100": {
+    "en": "Risk must be positive; percentage cannot exceed 100",
+    "fa": "ریسک باید مثبت و درصد حداکثر ۱۰۰ باشد"
+  },
+  "Order group saved in memory; file save failed": {
+    "en": "Order group saved in memory; file save failed",
+    "fa": "پیوند مجموعه سفارش در حافظه ثبت شد؛ ذخیره پرونده ناموفق بود"
+  },
+  "Group cancellation ": {
+    "en": "Group cancellation ",
+    "fa": "لغو مجموعه "
+  },
+  " accepted | Pending remaining ": {
+    "en": " accepted | Pending remaining ",
+    "fa": " پذیرفته شد | معلق باقی مانده "
+  },
+  " accepted ": {
+    "en": " accepted ",
+    "fa": " پذیرفته شد "
+  },
+  " Pending remaining ": {
+    "en": " Pending remaining ",
+    "fa": " معلق باقی مانده "
+  },
+  "; other orders retained": {
+    "en": "; other orders retained",
+    "fa": "؛ سایر سفارش ها حفظ شدند"
+  },
+  "Pending-group cancellation": {
+    "en": "Pending-group cancellation",
+    "fa": "لغو مجموعه معلق"
+  },
+  " | Accepted=": {
+    "en": " | Accepted=",
+    "fa": " | پذیرفته="
+  },
+  " Accepted=": {
+    "en": " Accepted=",
+    "fa": " پذیرفته="
+  },
+  " | Remaining=": {
+    "en": " | Remaining=",
+    "fa": " | باقی="
+  },
+  " Remaining=": {
+    "en": " Remaining=",
+    "fa": " باقی="
+  },
+  "Folder must stay inside Common Files; parent paths and other drives are not allowed": {
+    "en": "Folder must stay inside Common Files; parent paths and other drives are not allowed",
+    "fa": "پوشه باید زیر Common Files باشد؛ مسیر بالادستی یا درایو دیگر مجاز نیست"
+  },
+  "Could not save the folder preference": {
+    "en": "Could not save the folder preference",
+    "fa": "ذخیره تنظیم پوشه ناموفق بود"
+  },
+  "Screenshot folder saved; primary journal remains in its current location": {
+    "en": "Screenshot folder saved; primary journal remains in its current location",
+    "fa": "پوشه عکس ثبت شد؛ نسخه اصلی ژورنال در محل فعلی حفظ می شود"
+  },
+  "Screenshot captured; could not record the journal link": {
+    "en": "Screenshot captured; could not record the journal link",
+    "fa": "تصویر گرفته شد؛ ثبت پیوند در ژورنال ناموفق بود"
+  },
+  "Could not write the screenshot link": {
+    "en": "Could not write the screenshot link",
+    "fa": "نوشتن پیوند عکس ناموفق بود"
+  },
+  "Execution screenshot link": {
+    "en": "Execution screenshot link",
+    "fa": "پیوند اجرای سفارش"
+  },
+  "Could not record the screenshot link in the journal": {
+    "en": "Could not record the screenshot link in the journal",
+    "fa": "ثبت پیوند عکس در ژورنال انجام نشد"
+  },
+  "Screenshot ID: ": {
+    "en": "Screenshot ID: ",
+    "fa": "شناسه عکس: "
+  },
+  " | Position ": {
+    "en": " | Position ",
+    "fa": " | پوزیشن "
+  },
+  " Position ": {
+    "en": " Position ",
+    "fa": " پوزیشن "
+  },
+  " | Not linked to a position": {
+    "en": " | Not linked to a position",
+    "fa": " | بدون پیوند به پوزیشن"
+  },
+  " Not linked to a position": {
+    "en": " Not linked to a position",
+    "fa": " بدون پیوند به پوزیشن"
+  },
+  "Screenshot saved: ": {
+    "en": "Screenshot saved: ",
+    "fa": "تصویر ذخیره شد: "
+  },
+  " | Journal link was not saved": {
+    "en": " | Journal link was not saved",
+    "fa": " | ثبت پیوند ژورنال ناموفق بوده است"
+  },
+  " Journal link was not saved": {
+    "en": " Journal link was not saved",
+    "fa": " ثبت پیوند ژورنال ناموفق بوده است"
+  },
+  " | Extra folder copy saved": {
+    "en": " | Extra folder copy saved",
+    "fa": " | نسخه پوشه انتخابی هم ذخیره شد"
+  },
+  " Extra folder copy saved": {
+    "en": " Extra folder copy saved",
+    "fa": " نسخه پوشه انتخابی هم ذخیره شد"
+  },
+  " | Journal copy saved; extra folder copy failed": {
+    "en": " | Journal copy saved; extra folder copy failed",
+    "fa": " | نسخه ژورنال ذخیره شد؛ کپی پوشه انتخابی ناموفق بود"
+  },
+  " Journal copy saved; extra folder copy failed": {
+    "en": " Journal copy saved; extra folder copy failed",
+    "fa": " نسخه ژورنال ذخیره شد؛ کپی پوشه انتخابی ناموفق بود"
+  },
+  "Save screenshot": {
+    "en": "Save screenshot",
+    "fa": "ذخیره تصویر"
+  },
+  "'>Screenshot ": {
+    "en": "'>Screenshot ",
+    "fa": "'>عکس "
+  },
+  "<h2>Screenshot index</h2><p>Filenames identify screenshots. Unlinked screenshots are not assigned to positions.</p><table><thead><tr><th>Screenshot ID</th><th>Time and symbol</th><th>Position / order</th><th>Capture type</th></tr></thead><tbody>": {
+    "en": "<h2>Screenshot index</h2><p>Filenames identify screenshots. Unlinked screenshots are not assigned to positions.</p><table><thead><tr><th>Screenshot ID</th><th>Time and symbol</th><th>Position / order</th><th>Capture type</th></tr></thead><tbody>",
+    "fa": "<h2>فهرست تصاویر</h2><p>نام عکس، شناسه تصویر است. عکس بدون پیوند به پوزیشن نسبت داده نمی‌شود.</p><table><thead><tr><th>شناسه عکس</th><th>زمان و نماد</th><th>پوزیشن / سفارش</th><th>نوع ثبت</th></tr></thead><tbody>"
+  },
+  "Screenshot ID": {
+    "en": "Screenshot ID",
+    "fa": "شناسه عکس"
+  },
+  "Position ticket": {
+    "en": "Position ticket",
+    "fa": "تیکت پوزیشن"
+  },
+  "Capture type": {
+    "en": "Capture type",
+    "fa": "نوع ثبت"
+  },
+  "Position not specified": {
+    "en": "Position not specified",
+    "fa": "پوزیشن تعیین نشده"
+  },
+  "<br>Order ": {
+    "en": "<br>Order ",
+    "fa": "<br>سفارش "
+  },
+  "</tbody></table><p><a href='export_shots.csv'>Export screenshot index</a></p>": {
+    "en": "</tbody></table><p><a href='export_shots.csv'>Export screenshot index</a></p>",
+    "fa": "</tbody></table><p><a href='export_shots.csv'>خروجی فهرست تصاویر</a></p>"
+  },
+  "Previous quick-order result is unknown; check account history first": {
+    "en": "Previous quick-order result is unknown; check account history first",
+    "fa": "نتیجه سفارش سریع قبلی نامشخص است؛ ابتدا تاریخچه را بررسی کنید"
+  },
+  "Quick-order submission is not permitted": {
+    "en": "Quick-order submission is not permitted",
+    "fa": "اجازه ارسال سفارش سریع برقرار نیست"
+  },
+  "Valid price not received": {
+    "en": "Valid price not received",
+    "fa": "قیمت معتبر دریافت نشده"
+  },
+  "Volume must match the symbol's minimum and lot step": {
+    "en": "Volume must match the symbol's minimum and lot step",
+    "fa": "حجم را مطابق حداقل و گام لات نماد وارد کنید"
+  },
+  "ATR data is not ready yet": {
+    "en": "ATR data is not ready yet",
+    "fa": "داده ATR هنوز آماده نیست"
+  },
+  "Confirmed swing is unavailable": {
+    "en": "Confirmed swing is unavailable",
+    "fa": "کف یا سقف تأییدشده در دسترس نیست"
+  },
+  "Quick-order stop loss is invalid": {
+    "en": "Quick-order stop loss is invalid",
+    "fa": "حد ضرر سفارش سریع معتبر نیست"
+  },
+  "Quick-order check: ": {
+    "en": "Quick-order check: ",
+    "fa": "بررسی سفارش سریع: "
+  },
+  "Quick order accepted #": {
+    "en": "Quick order accepted #",
+    "fa": "سفارش سریع پذیرفته شد #"
+  },
+  "Yes": {
+    "en": "Yes",
+    "fa": "بله"
+  },
+  "No": {
+    "en": "No",
+    "fa": "خیر"
+  },
+  "Recorded entry screenshot": {
+    "en": "Recorded entry screenshot",
+    "fa": "عکس ثبت‌شدهٔ ورود"
+  },
+  "Fibonacci confirmation": {
+    "en": "Fibonacci confirmation",
+    "fa": "تأییدیه فیبوناچی"
+  },
+  "One-minute pullback entry": {
+    "en": "One-minute pullback entry",
+    "fa": "ورود در اصلاح یک دقیقه"
+  },
+  "Invalid report range; end date must not precede start date": {
+    "en": "Invalid report range; end date must not precede start date",
+    "fa": "بازهٔ گزارش معتبر نیست؛ تاریخ پایان باید بعد از شروع باشد"
+  },
+  "Account history is unavailable": {
+    "en": "Account history is unavailable",
+    "fa": "تاریخچهٔ حساب در دسترس نیست"
+  },
+  "Could not create the report folder; error ": {
+    "en": "Could not create the report folder; error ",
+    "fa": "ساخت پوشه گزارش ناموفق بود؛ کد "
+  },
+  "Could not write the report file": {
+    "en": "Could not write the report file",
+    "fa": "نوشتن فایل گزارش انجام نشد"
+  },
+  "Price": {
+    "en": "Price",
+    "fa": "قیمت"
+  },
+  "Profit": {
+    "en": "Profit",
+    "fa": "سود"
+  },
+  "Net": {
+    "en": "Net",
+    "fa": "خالص"
+  },
+  "Entry context": {
+    "en": "Entry context",
+    "fa": "شرایط ورود"
+  },
+  "Screenshot IDs": {
+    "en": "Screenshot IDs",
+    "fa": "شناسه تصاویر"
+  },
+  "Report export incomplete; previous reports retained": {
+    "en": "Report export incomplete; previous reports retained",
+    "fa": "نوشتن خروجی گزارش کامل نشد؛ فایل‌های گزارش قبلی حفظ شده‌اند"
+  },
+  "Could not build HTML report": {
+    "en": "Could not build HTML report",
+    "fa": "ساخت HTML ناموفق بود"
+  },
+  "Could not save HTML; CSV export is ready": {
+    "en": "Could not save HTML; CSV export is ready",
+    "fa": "ذخیرهٔ HTML ناموفق بود؛ خروجی CSV آماده است"
+  },
+  "HTML and CSV saved; open the report folder": {
+    "en": "HTML and CSV saved; open the report folder",
+    "fa": "گزارش HTML و CSV ذخیره شد؛ باز کردن پوشه گزارش را بزنید"
+  },
+  " | Missing screenshots: ": {
+    "en": " | Missing screenshots: ",
+    "fa": " | عکس ناموجود: "
+  },
+  " Missing screenshots: ": {
+    "en": " Missing screenshots: ",
+    "fa": " عکس ناموجود: "
+  },
+  "Report created; could not save its path": {
+    "en": "Report created; could not save its path",
+    "fa": "گزارش ساخته شد؛ ذخیره مسیر آخرین گزارش ناموفق بود"
+  },
+  "Report export": {
+    "en": "Report export",
+    "fa": "خروجی گزارش"
+  },
+  " to ": {
+    "en": " to ",
+    "fa": " تا "
+  },
+  "File status": {
+    "en": "File status",
+    "fa": "وضعیت فایل"
+  },
+  "File unavailable": {
+    "en": "File unavailable",
+    "fa": "فایل در دسترس نیست"
+  },
+  "Generate a report first; its path appears below the button": {
+    "en": "Generate a report first; its path appears below the button",
+    "fa": "ابتدا گزارش را بسازید؛ مسیر خروجی در کادر زیر دکمه است"
+  },
+  "Report folder opened in Windows": {
+    "en": "Report folder opened in Windows",
+    "fa": "پوشه گزارش در ویندوز باز شد"
+  },
+  "Could not open folder; Windows ": {
+    "en": "Could not open folder; Windows ",
+    "fa": "بازکردن پوشه ناموفق؛ Windows "
+  },
+  "; copy the path from the field": {
+    "en": "; copy the path from the field",
+    "fa": "؛ مسیر را از کادر کپی کنید"
+  },
+  "DLL-free mode: copy the path below the button into Windows File Explorer": {
+    "en": "DLL-free mode: copy the path below the button into Windows File Explorer",
+    "fa": "نسخه بدون DLL: مسیر زیر دکمه را کپی و در نوار آدرس پوشه ویندوز وارد کنید"
+  },
+  "Value is outside the permitted range": {
+    "en": "Value is outside the permitted range",
+    "fa": "مقدار خارج از بازهٔ مجاز است"
+  },
+  "Duplicate EMA period": {
+    "en": "Duplicate EMA period",
+    "fa": "دوره EMA تکراری است"
+  },
+  "Invalid stop or target direction": {
+    "en": "Invalid stop or target direction",
+    "fa": "جهت حد ضرر یا هدف معتبر نیست"
+  },
+  "Risk cannot be calculated": {
+    "en": "Risk cannot be calculated",
+    "fa": "ریسک قابل محاسبه نیست"
+  },
+  "Volume is below the broker minimum": {
+    "en": "Volume is below the broker minimum",
+    "fa": "حجم کمتر از حداقل مجاز بروکر است"
+  },
+  "Could not calculate profit or margin": {
+    "en": "Could not calculate profit or margin",
+    "fa": "محاسبه سود یا مارجین ناموفق بود"
+  },
+  "Independent stage stops require a hedging account": {
+    "en": "Independent stage stops require a hedging account",
+    "fa": "پله های دارای استاپ مستقل به حساب Hedging نیاز دارند"
+  },
+  "Each stage allocation must be positive": {
+    "en": "Each stage allocation must be positive",
+    "fa": "سهم هر پله باید مثبت باشد"
+  },
+  "Stage allocations must total 100 percent": {
+    "en": "Stage allocations must total 100 percent",
+    "fa": "مجموع سهم پله‌ها باید ۱۰۰ درصد باشد"
+  },
+  "Combined stage risk exceeds the selected limit": {
+    "en": "Combined stage risk exceeds the selected limit",
+    "fa": "مجموع ریسک پله ها از سقف انتخابی بیشتر است"
+  },
+  "Insufficient free margin for all stages": {
+    "en": "Insufficient free margin for all stages",
+    "fa": "مارجین آزاد برای مجموع پله ها کافی نیست"
+  },
+  "Invalid stop loss or buffer": {
+    "en": "Invalid stop loss or buffer",
+    "fa": "حد ضرر یا بافر معتبر نیست"
+  },
+  "Action": {
+    "en": "Action",
+    "fa": "عملیات"
+  },
+  "Ticket": {
+    "en": "Ticket",
+    "fa": "تیکت"
+  },
+  "Details": {
+    "en": "Details",
+    "fa": "جزئیات"
+  },
+  "Off": {
+    "en": "Off",
+    "fa": "خاموش",
+    "ar": "متوقف",
+    "zh": "关闭",
+    "fr": "Désactivé",
+    "hi": "बंद",
+    "es": "Desactivado"
+  },
+  "Structure and zones": {
+    "en": "Structure and zones",
+    "fa": "ساختار و نواحی",
+    "ar": "الهيكل والمناطق",
+    "zh": "结构和区域",
+    "fr": "Structure et zones",
+    "hi": "संरचना और क्षेत्र",
+    "es": "Estructura y zonas"
+  },
+  "Tool controls": {
+    "en": "Tool controls",
+    "fa": "کنترل ابزارها",
+    "ar": "التحكم بالأدوات",
+    "zh": "工具控制",
+    "fr": "Commandes des outils",
+    "hi": "उपकरण नियंत्रण",
+    "es": "Controles de herramientas"
+  },
+  "Show drawings": {
+    "en": "Show drawings",
+    "fa": "نمایش ترسیم‌ها",
+    "ar": "إظهار الرسومات",
+    "zh": "显示绘图",
+    "fr": "Afficher les tracés",
+    "hi": "चित्र दिखाएँ",
+    "es": "Mostrar dibujos"
+  },
+  "Hide drawings": {
+    "en": "Hide drawings",
+    "fa": "پنهان کردن ترسیم‌ها",
+    "ar": "إخفاء الرسومات",
+    "zh": "隐藏绘图",
+    "fr": "Masquer les tracés",
+    "hi": "चित्र छिपाएँ",
+    "es": "Ocultar dibujos"
+  },
+  "Clear chart tools": {
+    "en": "Clear chart tools",
+    "fa": "پاک کردن ابزارهای چارت",
+    "ar": "مسح أدوات الرسم",
+    "zh": "清除图表工具",
+    "fr": "Effacer les outils du graphique",
+    "hi": "चार्ट उपकरण साफ़ करें",
+    "es": "Borrar herramientas del gráfico"
+  },
+  "Reset Fibonacci and trendline anchors to automatic": {
+    "en": "Reset Fibonacci and trendline anchors to automatic",
+    "fa": "بازگشت نقاط فیبوناچی و ترندلاین به خودکار"
+  },
+  "Chart colors": {
+    "en": "Chart colors",
+    "fa": "رنگ چارت",
+    "ar": "ألوان الرسم",
+    "zh": "图表颜色",
+    "fr": "Couleurs du graphique",
+    "hi": "चार्ट के रंग",
+    "es": "Colores del gráfico"
+  },
+  "Could not save EMA period": {
+    "en": "Could not save EMA period",
+    "fa": "ذخیره دوره EMA انجام نشد"
+  },
+  "Automatic screenshot failed; chart data was not ready": {
+    "en": "Automatic screenshot failed; chart data was not ready",
+    "fa": "ثبت خودکار تصویر انجام نشد؛ دادهٔ چارت آماده نبود"
+  },
+  "Automatic M5 screenshot after exit": {
+    "en": "Automatic M5 screenshot after exit",
+    "fa": "عکس خودکار M5 پس از خروج"
+  },
+  "Automatic M5 screenshot at entry": {
+    "en": "Automatic M5 screenshot at entry",
+    "fa": "عکس خودکار M5 هنگام ورود"
+  },
+  "Set entry price and stop loss": {
+    "en": "Set entry price and stop loss",
+    "fa": "قیمت ورود و حد ضرر را تعیین کنید"
+  },
+  "Stop loss must be on the loss side": {
+    "en": "Stop loss must be on the loss side",
+    "fa": "حد ضرر باید در سمت زیان باشد"
+  },
+  "Take profit must be on the profit side": {
+    "en": "Take profit must be on the profit side",
+    "fa": "حد سود باید در مسیر سود باشد"
+  },
+  "Could not calculate symbol risk": {
+    "en": "Could not calculate symbol risk",
+    "fa": "محاسبه ریسک نماد ممکن نشد"
+  },
+  "Calculated volume is below the broker minimum": {
+    "en": "Calculated volume is below the broker minimum",
+    "fa": "حجم محاسبه شده کمتر از حداقل مجاز بروکر است"
+  },
+  "Could not calculate profit": {
+    "en": "Could not calculate profit",
+    "fa": "محاسبه سود ممکن نشد"
+  },
+  "Could not calculate margin": {
+    "en": "Could not calculate margin",
+    "fa": "محاسبه مارجین ممکن نشد"
+  },
+  "Connection or automated trading permission is unavailable": {
+    "en": "Connection or automated trading permission is unavailable",
+    "fa": "اتصال یا اجازه معامله خودکار فعال نیست"
+  },
+  "Order check: ": {
+    "en": "Order check: ",
+    "fa": "بررسی سفارش: "
+  },
+  "Broker response: ": {
+    "en": "Broker response: ",
+    "fa": "پاسخ بروکر: "
+  },
+  "Order error": {
+    "en": "Order error",
+    "fa": "خطای سفارش"
+  },
+  "Manual panel exit": {
+    "en": "Manual panel exit",
+    "fa": "خروج دستی پنل"
+  },
+  "Close position": {
+    "en": "Close position",
+    "fa": "بستن پوزیشن"
+  },
+  "Daily-loss threshold reached; new orders require warning acknowledgement": {
+    "en": "Daily-loss threshold reached; new orders require warning acknowledgement",
+    "fa": "حد زیان روزانه رسید؛ سفارش تازه با تأیید هشدار"
+  },
+  "Daily-loss warning": {
+    "en": "Daily-loss warning",
+    "fa": "هشدار حد زیان روزانه"
+  },
+  "Stop modification": {
+    "en": "Stop modification",
+    "fa": "تغییر استاپ"
+  },
+  "Waiting for profit to reach ": {
+    "en": "Waiting for profit to reach ",
+    "fa": "منتظر رسیدن سود به "
+  },
+  "Initial risk is unknown for R-step management": {
+    "en": "Initial risk is unknown for R-step management",
+    "fa": "ریسک اولیه برای مدل R مشخص نیست"
+  },
+  "Active; existing stop is better": {
+    "en": "Active; existing stop is better",
+    "fa": "فعال؛ استاپ فعلی بهتر است"
+  },
+  "Trailing ": {
+    "en": "Trailing ",
+    "fa": "تریلینگ "
+  },
+  "Active; last stop accepted": {
+    "en": "Active; last stop accepted",
+    "fa": "فعال؛ آخرین استاپ پذیرفته شد"
+  },
+  "Active; last change failed; check broker response": {
+    "en": "Active; last change failed; check broker response",
+    "fa": "فعال؛ آخرین تغییر اجرا نشد؛ پیام بروکر را بررسی کنید"
+  },
+  "Position is no longer open": {
+    "en": "Position is no longer open",
+    "fa": "پوزیشن دیگر باز نیست"
+  },
+  "Settings recorded; connection or stop-management permission unavailable": {
+    "en": "Settings recorded; connection or stop-management permission unavailable",
+    "fa": "تنظیم ثبت شد؛ اتصال یا اجازه مدیریت استاپ آماده نیست"
+  },
+  "Active; waiting for symbol price": {
+    "en": "Active; waiting for symbol price",
+    "fa": "فعال؛ منتظر قیمت نماد"
+  },
+  "Active; waiting for a confirmed swing on the selected timeframe": {
+    "en": "Active; waiting for a confirmed swing on the selected timeframe",
+    "fa": "فعال؛ منتظر کف یا سقف تأییدشده در تایم انتخابی"
+  },
+  "Active; waiting for ATR data": {
+    "en": "Active; waiting for ATR data",
+    "fa": "فعال؛ منتظر آماده‌شدن داده ATR"
+  },
+  "Trailing is active; existing stop provides better protection": {
+    "en": "Trailing is active; existing stop provides better protection",
+    "fa": "تریلینگ فعال است؛ استاپ فعلی محافظت بیشتری دارد"
+  },
+  "Trailing activated; stop sent to broker": {
+    "en": "Trailing activated; stop sent to broker",
+    "fa": "تریلینگ فعال شد؛ استاپ به بروکر ارسال شد"
+  },
+  "Active; stop not applied; check price distance and broker response": {
+    "en": "Active; stop not applied; check price distance and broker response",
+    "fa": "فعال؛ استاپ اعمال نشد؛ فاصله قیمت یا پاسخ بروکر را بررسی کنید"
+  },
+  "Recovering position state; try again shortly": {
+    "en": "Recovering position state; try again shortly",
+    "fa": "در حال بازیابی وضعیت معاملات؛ چند لحظه بعد تلاش کنید"
+  },
+  "Initial risk is unknown; R-step was not enabled": {
+    "en": "Initial risk is unknown; R-step was not enabled",
+    "fa": "ریسک اولیه این پوزیشن مشخص نیست؛ پلکانی R فعال نشد"
+  },
+  "Set an initial stop loss for this position first": {
+    "en": "Set an initial stop loss for this position first",
+    "fa": "ابتدا برای پوزیشن حد ضرر اولیه ثبت کنید"
+  },
+  "Invalid stop buffer": {
+    "en": "Invalid stop buffer",
+    "fa": "بافر استاپ معتبر نیست"
+  },
+  "Fixed stop": {
+    "en": "Fixed stop",
+    "fa": "استاپ ثابت"
+  },
+  "Stop-model selection": {
+    "en": "Stop-model selection",
+    "fa": "انتخاب مدل استاپ"
+  },
+  "Existing stop remained fixed": {
+    "en": "Existing stop remained fixed",
+    "fa": "استاپ فعلی ثابت ماند"
+  },
+  "Could not calculate cost coverage": {
+    "en": "Could not calculate cost coverage",
+    "fa": "محاسبه پوشش هزینه ممکن نیست"
+  },
+  "Break-even check": {
+    "en": "Break-even check",
+    "fa": "بررسی ریسک فری"
+  },
+  "Request=": {
+    "en": "Request=",
+    "fa": "درخواست="
+  },
+  " | Cost=": {
+    "en": " | Cost=",
+    "fa": " | هزینه="
+  },
+  " Cost=": {
+    "en": " Cost=",
+    "fa": " هزینه="
+  },
+  " | Margin=": {
+    "en": " | Margin=",
+    "fa": " | حاشیه="
+  },
+  " Margin=": {
+    "en": " Margin=",
+    "fa": " حاشیه="
+  },
+  "Break-even applied | SL ": {
+    "en": "Break-even applied | SL ",
+    "fa": "ریسک فری ثبت شد | SL "
+  },
+  "Break-even applied ": {
+    "en": "Break-even applied ",
+    "fa": "ریسک فری ثبت شد "
+  },
+  " SL ": {
+    "en": " SL ",
+    "fa": " SL "
+  },
+  " | Estimated net ": {
+    "en": " | Estimated net ",
+    "fa": " | خالص برآوردی "
+  },
+  " Estimated net ": {
+    "en": " Estimated net ",
+    "fa": " خالص برآوردی "
+  },
+  "Stop request accepted; final price confirmation awaits account response": {
+    "en": "Stop request accepted; final price confirmation awaits account response",
+    "fa": "درخواست استاپ پذیرفته شد؛ تأیید قیمت نهایی در انتظار پاسخ حساب"
+  },
+  "Break-even not applied; price has not advanced enough or existing stop is better": {
+    "en": "Break-even not applied; price has not advanced enough or existing stop is better",
+    "fa": "ریسک فری انجام نشد؛ قیمت کافی جلو نرفته یا استاپ فعلی بهتر است"
+  },
+  "Technical exit alert: RSI reverse cross on a closed M5 candle": {
+    "en": "Technical exit alert: RSI reverse cross on a closed M5 candle",
+    "fa": "هشدار خروج تکنیکال: شکست معکوس میانگین RSI در کندل بسته پنج دقیقه"
+  },
+  "RSI alert": {
+    "en": "RSI alert",
+    "fa": "هشدار RSI"
+  },
+  "Alert only; exit manually": {
+    "en": "Alert only; exit manually",
+    "fa": "فقط هشدار؛ خروج دستی"
+  },
+  "This pending order is no longer active": {
+    "en": "This pending order is no longer active",
+    "fa": "این سفارش معلق دیگر فعال نیست"
+  },
+  "Cancelling an order does not close an open position": {
+    "en": "Cancelling an order does not close an open position",
+    "fa": "پوزیشن باز با دکمه لغو سفارش بسته نمی شود"
+  },
+  "Cancel pending order": {
+    "en": "Cancel pending order",
+    "fa": "لغو سفارش معلق"
+  },
+  "Pending order cancelled #": {
+    "en": "Pending order cancelled #",
+    "fa": "سفارش معلق لغو شد #"
+  },
+  "News data not received yet": {
+    "en": "News data not received yet",
+    "fa": "اطلاعات خبر هنوز دریافت نشده"
+  },
+  "Focused": {
+    "en": "Focused",
+    "fa": "متمرکز",
+    "ar": "مركز",
+    "zh": "专注",
+    "fr": "Concentré",
+    "hi": "एकाग्र",
+    "es": "Concentrado"
+  },
+  "Tired": {
+    "en": "Tired",
+    "fa": "خسته",
+    "ar": "متعب",
+    "zh": "疲惫",
+    "fr": "Fatigué",
+    "hi": "थका हुआ",
+    "es": "Cansado"
+  },
+  "Rushed": {
+    "en": "Rushed",
+    "fa": "عجول",
+    "ar": "متسرع",
+    "zh": "急躁",
+    "fr": "Pressé",
+    "hi": "जल्दबाज़",
+    "es": "Apresurado"
+  },
+  "Greed": {
+    "en": "Greed",
+    "fa": "طمع",
+    "ar": "طمع",
+    "zh": "贪婪",
+    "fr": "Avidité",
+    "hi": "लालच",
+    "es": "Codicia"
+  },
+  "Revenge trading": {
+    "en": "Revenge trading",
+    "fa": "انتقام از بازار",
+    "ar": "تداول انتقامي",
+    "zh": "报复性交易",
+    "fr": "Trading de revanche",
+    "hi": "बदले की ट्रेडिंग",
+    "es": "Operar por revancha"
+  },
+  "Fear of missing out": {
+    "en": "Fear of missing out",
+    "fa": "ترس از جا ماندن",
+    "ar": "الخوف من فوات الفرصة",
+    "zh": "错失恐惧",
+    "fr": "Peur de manquer",
+    "hi": "मौका छूटने का डर",
+    "es": "Miedo a perder la oportunidad"
+  },
+  "Alireza | ": {
+    "en": "Alireza | ",
+    "fa": "علیرضا | "
+  },
+  "Alireza ": {
+    "en": "Alireza ",
+    "fa": "علیرضا "
+  },
+  "Trade management 0123456789": {
+    "en": "Trade management 0123456789",
+    "fa": "آگ یک معامله 0123456789"
+  },
+  "folder": {
+    "en": "folder",
+    "fa": "پوشه"
+  },
+  "time": {
+    "en": "time",
+    "fa": "لحظه"
+  },
+  "Previous": {
+    "en": "Previous",
+    "fa": "قبلی",
+    "ar": "السابق",
+    "zh": "上一页",
+    "fr": "Précédent",
+    "hi": "पिछला",
+    "es": "Anterior"
+  },
+  "Next": {
+    "en": "Next",
+    "fa": "بعدی",
+    "ar": "التالي",
+    "zh": "下一页",
+    "fr": "Suivant",
+    "hi": "अगला",
+    "es": "Siguiente"
+  },
+  "General": {
+    "en": "General",
+    "fa": "عمومی",
+    "ar": "عام",
+    "zh": "常规",
+    "fr": "Général",
+    "hi": "सामान्य",
+    "es": "General"
+  },
+  "General settings": {
+    "en": "General settings",
+    "fa": "تنظیمات عمومی",
+    "ar": "الإعدادات العامة",
+    "zh": "常规设置",
+    "fr": "Paramètres généraux",
+    "hi": "सामान्य सेटिंग्स",
+    "es": "Configuración general"
+  },
+  "Language": {
+    "en": "Language",
+    "fa": "زبان",
+    "ar": "اللغة",
+    "zh": "语言",
+    "fr": "Langue",
+    "hi": "भाषा",
+    "es": "Idioma"
+  },
+  "Automatic": {
+    "en": "Automatic",
+    "fa": "خودکار",
+    "ar": "تلقائي",
+    "zh": "自动",
+    "fr": "Automatique",
+    "hi": "स्वचालित",
+    "es": "Automático"
+  },
+  "Market context": {
+    "en": "Market context",
+    "fa": "وضعیت بازار",
+    "ar": "حالة السوق",
+    "zh": "市场环境",
+    "fr": "Contexte du marché",
+    "hi": "बाज़ार स्थिति",
+    "es": "Contexto de mercado"
+  },
+  "Market context labels": {
+    "en": "Market context labels",
+    "fa": "نام معیارهای بازار",
+    "ar": "تسميات حالة السوق",
+    "zh": "市场字段名称",
+    "fr": "Champs du contexte",
+    "hi": "बाज़ार फ़ील्ड के नाम",
+    "es": "Campos del contexto"
+  },
+  "Context field ": {
+    "en": "Context field ",
+    "fa": "معیار بازار ",
+    "ar": "حقل السوق ",
+    "zh": "市场字段 ",
+    "fr": "Champ de contexte ",
+    "hi": "बाज़ार फ़ील्ड ",
+    "es": "Campo de contexto "
+  },
+  "Channel": {
+    "en": "Channel",
+    "fa": "کانال",
+    "ar": "القناة",
+    "zh": "通道",
+    "fr": "Canal",
+    "hi": "चैनल",
+    "es": "Canal"
+  },
+  "Trend": {
+    "en": "Trend",
+    "fa": "جهت روند",
+    "ar": "الاتجاه",
+    "zh": "趋势",
+    "fr": "Tendance",
+    "hi": "रुझान",
+    "es": "Tendencia"
+  },
+  "Not set": {
+    "en": "Not set",
+    "fa": "انتخاب نشده",
+    "ar": "غير محدد",
+    "zh": "未设置",
+    "fr": "Non renseigné",
+    "hi": "चयन नहीं",
+    "es": "Sin definir"
+  },
+  "Bullish": {
+    "en": "Bullish",
+    "fa": "صعودی",
+    "ar": "صاعد",
+    "zh": "看涨",
+    "fr": "Haussier",
+    "hi": "तेज़ी",
+    "es": "Alcista"
+  },
+  "Bearish": {
+    "en": "Bearish",
+    "fa": "نزولی",
+    "ar": "هابط",
+    "zh": "看跌",
+    "fr": "Baissier",
+    "hi": "मंदी",
+    "es": "Bajista"
+  },
+  "Neutral": {
+    "en": "Neutral",
+    "fa": "خنثی",
+    "ar": "محايد",
+    "zh": "中性",
+    "fr": "Neutre",
+    "hi": "तटस्थ",
+    "es": "Neutral"
+  },
+  "M5 entry checklist": {
+    "en": "M5 entry checklist",
+    "fa": "شروط ورود M5",
+    "ar": "شروط الدخول M5",
+    "zh": "M5 入场清单",
+    "fr": "Conditions d'entrée M5",
+    "hi": "M5 प्रवेश जाँच सूची",
+    "es": "Condiciones de entrada M5"
+  },
+  "Checklist settings": {
+    "en": "Checklist settings",
+    "fa": "تنظیمات چک‌لیست",
+    "ar": "إعدادات قائمة التحقق",
+    "zh": "清单设置",
+    "fr": "Paramètres de la liste",
+    "hi": "जाँच सूची सेटिंग्स",
+    "es": "Configuración de lista"
+  },
+  "Condition ": {
+    "en": "Condition ",
+    "fa": "شرط ",
+    "ar": "الشرط ",
+    "zh": "条件 ",
+    "fr": "Condition ",
+    "hi": "शर्त ",
+    "es": "Condición "
+  },
+  " (configure in Settings)": {
+    "en": " (configure in Settings)",
+    "fa": " (در تنظیمات بنویسید)",
+    "ar": " (حددها في الإعدادات)",
+    "zh": "（请在设置中填写）",
+    "fr": " (à définir dans Paramètres)",
+    "hi": " (सेटिंग्स में लिखें)",
+    "es": " (definir en Configuración)"
+  },
+  "Configure your checklist in Settings": {
+    "en": "Configure your checklist in Settings",
+    "fa": "شروط خود را در تنظیمات بنویسید",
+    "ar": "حدد شروطك في الإعدادات",
+    "zh": "请在设置中定义清单",
+    "fr": "Définissez vos conditions dans Paramètres",
+    "hi": "सेटिंग्स में अपनी शर्तें लिखें",
+    "es": "Define tus condiciones en Configuración"
+  },
+  "Not checked: ": {
+    "en": "Not checked: ",
+    "fa": "تأیید نشده: ",
+    "ar": "غير مؤكد: ",
+    "zh": "未勾选：",
+    "fr": "Non coché : ",
+    "hi": "अचिह्नित: ",
+    "es": "Sin marcar: "
+  },
+  "Define this condition in Settings > Checklist first": {
+    "en": "Define this condition in Settings > Checklist first",
+    "fa": "ابتدا این شرط را در تنظیمات ← چک‌لیست بنویسید",
+    "ar": "حدد هذا الشرط أولا في الإعدادات > قائمة التحقق",
+    "zh": "请先在设置 > 检查清单中填写此条件",
+    "fr": "Définissez cette condition dans Paramètres > Liste de contrôle",
+    "hi": "पहले सेटिंग्स > जाँच सूची में यह शर्त लिखें",
+    "es": "Define primero esta condición en Configuración > Lista de control"
+  },
+  "Define your own conditions in Settings > Checklist. All checks start empty.": {
+    "en": "Define your own conditions in Settings > Checklist. All checks start empty.",
+    "fa": "شروط خود را در تنظیمات ← چک‌لیست بنویسید. همه تیک‌ها در شروع خالی‌اند.",
+    "ar": "حدد شروطك في الإعدادات > قائمة التحقق. تبدأ جميع الخانات فارغة.",
+    "zh": "在设置 > 检查清单中填写自己的条件。所有选项初始均未勾选。",
+    "fr": "Définissez vos conditions dans Paramètres > Liste de contrôle. Toutes les cases démarrent vides.",
+    "hi": "सेटिंग्स > जाँच सूची में अपनी शर्तें लिखें। शुरुआत में सभी खाने खाली हैं।",
+    "es": "Define tus condiciones en Configuración > Lista de control. Todas las casillas empiezan vacías."
+  },
+  "Review the conditions again after each new M5 candle.": {
+    "en": "Review the conditions again after each new M5 candle.",
+    "fa": "با هر کندل جدید M5 شروط را دوباره بررسی کنید.",
+    "ar": "راجع الشروط مجددا عند كل شمعة M5 جديدة.",
+    "zh": "每根新 M5 K 线出现后请重新检查条件。",
+    "fr": "Revoyez les conditions à chaque nouvelle bougie M5.",
+    "hi": "हर नई M5 कैंडल पर शर्तें फिर जाँचें।",
+    "es": "Revisa las condiciones con cada nueva vela M5."
+  },
+  "Type your own rules. Blank conditions are excluded from the completion score. Editing a rule clears its previous check.": {
+    "en": "Type your own rules. Blank conditions are excluded from the completion score. Editing a rule clears its previous check.",
+    "fa": "شروط خود را بنویسید. موارد خالی در درصد تکمیل محاسبه نمی‌شوند. تغییر متن شرط تیک آن را پاک می‌کند.",
+    "ar": "اكتب شروطك. لا تدخل الشروط الفارغة في نسبة الإكمال. تعديل الشرط يلغي تأكيده السابق.",
+    "zh": "填写自己的规则。空白条件不计入完成度。编辑规则会清除原勾选。",
+    "fr": "Saisissez vos règles. Les conditions vides sont exclues du taux de complétion. Modifier une règle décoche sa case.",
+    "hi": "अपने नियम लिखें। खाली शर्तें पूर्णता में नहीं गिनी जातीं। नियम बदलने पर उसका निशान हट जाता है।",
+    "es": "Escribe tus reglas. Las condiciones vacías no cuentan en el porcentaje. Editar una regla desmarca su casilla."
+  },
+  "Each field is recorded separately for H1, H4 and D1 as bullish, bearish or neutral. These observations are manual.": {
+    "en": "Each field is recorded separately for H1, H4 and D1 as bullish, bearish or neutral. These observations are manual.",
+    "fa": "هر معیار در H1، H4 و D1 جداگانه صعودی، نزولی یا خنثی ثبت می‌شود. این مشاهدات دستی‌اند.",
+    "ar": "يسجل كل حقل مستقلا على H1 وH4 وD1 كصاعد أو هابط أو محايد. الملاحظات يدوية.",
+    "zh": "各字段在 H1、H4 和 D1 分别记录为看涨、看跌或中性。这些观察由用户手动填写。",
+    "fr": "Chaque champ est saisi séparément pour H1, H4 et D1 : haussier, baissier ou neutre. Ces observations sont manuelles.",
+    "hi": "हर फ़ील्ड H1, H4 और D1 पर अलग से तेज़ी, मंदी या तटस्थ दर्ज होती है। ये अवलोकन मैनुअल हैं।",
+    "es": "Cada campo se registra por separado en H1, H4 y D1 como alcista, bajista o neutral. Las observaciones son manuales."
+  },
+  "Notes": {
+    "en": "Notes",
+    "fa": "یادداشت",
+    "ar": "ملاحظات",
+    "zh": "备注",
+    "fr": "Notes",
+    "hi": "नोट्स",
+    "es": "Notas"
+  },
+  "Emotion warning: pause and review your plan before trading. This reminder does not block orders.": {
+    "en": "Emotion warning: pause and review your plan before trading. This reminder does not block orders.",
+    "fa": "هشدار احساسات: پیش از معامله مکث و برنامه‌ات را بررسی کن. این یادآوری مانع ارسال سفارش نمی‌شود.",
+    "ar": "تنبيه مشاعر: توقف وراجع خطتك قبل التداول. هذا التذكير لا يمنع الأوامر.",
+    "zh": "情绪提醒：交易前请暂停并检查计划。此提醒不会阻止下单。",
+    "fr": "Alerte émotionnelle : faites une pause et revoyez votre plan avant de trader. Ce rappel ne bloque pas les ordres.",
+    "hi": "भावनात्मक चेतावनी: ट्रेड से पहले रुकें और योजना जाँचें। यह चेतावनी ऑर्डर नहीं रोकती।",
+    "es": "Aviso emocional: haz una pausa y revisa tu plan antes de operar. Este aviso no bloquea órdenes."
+  },
+  "Save checklist and screenshot": {
+    "en": "Save checklist and screenshot",
+    "fa": "ثبت چک‌لیست و تصویر",
+    "ar": "حفظ القائمة والصورة",
+    "zh": "保存清单和截图",
+    "fr": "Enregistrer liste et capture",
+    "hi": "जाँच सूची और चित्र सहेजें",
+    "es": "Guardar lista y captura"
+  },
+  "Reset M5 checks": {
+    "en": "Reset M5 checks",
+    "fa": "پاک کردن تیک‌های M5",
+    "ar": "مسح تأكيدات M5",
+    "zh": "清除 M5 勾选",
+    "fr": "Réinitialiser les cases M5",
+    "hi": "M5 चिह्न साफ़ करें",
+    "es": "Reiniciar casillas M5"
+  },
+  "Clear context, emotions and notes": {
+    "en": "Clear context, emotions and notes",
+    "fa": "پاک کردن وضعیت، احساسات و یادداشت",
+    "ar": "مسح الحالة والمشاعر والملاحظات",
+    "zh": "清除环境、情绪和备注",
+    "fr": "Effacer contexte, émotions et notes",
+    "hi": "स्थिति, भावनाएँ और नोट्स साफ़ करें",
+    "es": "Borrar contexto, emociones y notas"
+  },
+  "Go to trading": {
+    "en": "Go to trading",
+    "fa": "رفتن به معامله",
+    "ar": "الانتقال للتداول",
+    "zh": "前往交易",
+    "fr": "Aller au trading",
+    "hi": "ट्रेडिंग पर जाएँ",
+    "es": "Ir a operaciones"
+  },
+  "Completion ": {
+    "en": "Completion ",
+    "fa": "تکمیل ",
+    "ar": "الإكمال ",
+    "zh": "完成度 ",
+    "fr": "Complétion ",
+    "hi": "पूर्णता ",
+    "es": "Completado "
+  },
+  "Your checklist is complete": {
+    "en": "Your checklist is complete",
+    "fa": "چک‌لیست شما کامل است",
+    "ar": "قائمتك مكتملة",
+    "zh": "清单已完成",
+    "fr": "Votre liste est complète",
+    "hi": "आपकी जाँच सूची पूरी है",
+    "es": "Tu lista está completa"
+  },
+  "Review incomplete conditions": {
+    "en": "Review incomplete conditions",
+    "fa": "شروط تکمیل‌نشده را بررسی کنید",
+    "ar": "راجع الشروط غير المكتملة",
+    "zh": "请检查未完成的条件",
+    "fr": "Vérifiez les conditions incomplètes",
+    "hi": "अधूरी शर्तें जाँचें",
+    "es": "Revisa las condiciones pendientes"
+  },
+  "Public 0.3.0 | Start with a demo account": {
+    "en": "Public 0.3.0 | Start with a demo account",
+    "fa": "نسخه عمومی ۰٫۳٫۰ | ابتدا با دمو شروع کنید",
+    "ar": "نسخة عامة 0.3.0 | ابدأ بحساب تجريبي",
+    "zh": "公开版 0.3.0 | 请先使用模拟账户",
+    "fr": "Version publique 0.3.0 | Commencez en démo",
+    "hi": "सार्वजनिक 0.3.0 | पहले डेमो खाता आज़माएँ",
+    "es": "Versión pública 0.3.0 | Empieza con una cuenta demo"
+  },
+  "Documentation preview - trading disabled": {
+    "en": "Documentation preview - trading disabled",
+    "fa": "پیش‌نمایش مستندات؛ معامله غیرفعال",
+    "ar": "معاينة التوثيق - التداول متوقف",
+    "zh": "文档预览 - 交易已禁用",
+    "fr": "Aperçu de documentation - trading désactivé",
+    "hi": "दस्तावेज़ पूर्वावलोकन - ट्रेडिंग बंद",
+    "es": "Vista de documentación - operaciones desactivadas"
+  },
+  "Cash": {
+    "en": "Cash",
+    "fa": "مبلغ",
+    "ar": "مبلغ",
+    "zh": "金额",
+    "fr": "Montant",
+    "hi": "राशि",
+    "es": "Importe"
+  },
+  "Lots": {
+    "en": "Lots",
+    "fa": "لات",
+    "ar": "عقود",
+    "zh": "手数",
+    "fr": "Lots",
+    "hi": "लॉट",
+    "es": "Lotes"
+  },
+  "Positions": {
+    "en": "Positions",
+    "fa": "پوزیشن‌ها",
+    "ar": "الصفقات",
+    "zh": "持仓",
+    "fr": "Positions",
+    "hi": "पोज़िशन",
+    "es": "Posiciones"
+  }
+}

@@ -1,0 +1,9 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..');const dir=fs.existsSync(path.join(root,'Alireza'))?path.join(root,'Alireza'):path.join(root,'Source','Alireza');
+const source=fs.readdirSync(dir).filter(n=>/\.mq[h5]$/.test(n)).map(n=>fs.readFileSync(path.join(dir,n),'utf8')).join('\n');
+function body(name){const at=source.search(new RegExp('(?:bool|void|double|int|ulong|datetime|string|color)\\s+'+name+'\\s*\\('));if(at<0)throw Error('Missing '+name);const start=source.indexOf('{',at);let end=start+1,depth=1;while(depth&&end<source.length){if(source[end]==='{')depth++;if(source[end]==='}')depth--;end++;}return source.slice(start,end);}
+function translate(s){return s.replace(/\b(?:string|int|double|ulong|long)\s+(\w+)\[\]=\{([\s\S]*?)\};/g,'let $1=[$2];').replace(/\b(?:ulong|uint|double|uint|int|string|bool|datetime|ushort|long)\s+(\w+)\[\];/g,'let $1=[];').replace(/\b(?:MqlTick|MqlTradeRequest|MqlTradeCheckResult|MqlTradeResult|MqlDateTime|MqlCalendarEvent|MqlCalendarCountry|MqlCalendarValue|PositionState|NewsEvent|PhotoLink|GroupLeg|BulkCloseLeg|ReportMeta017)\s+(\w+);/g,'let $1={};').replace(/\b(?:NewsEvent|MqlCalendarValue)\s+(\w+)\[\];/g,'let $1=[];').replace(/\((?:int|long|ulong|uint|ushort|double|string|ENUM_TIMEFRAMES|ENUM_ORDER_TYPE|ENUM_DEAL_TYPE|ENUM_DEAL_ENTRY|ENUM_DEAL_REASON)\)/g,'').replace(/\b(?:double|uint|int|string|bool|datetime|ushort|ulong|long|MqlCalendarValue|MqlCalendarEvent|MqlCalendarCountry|PositionState|NewsEvent|PhotoLink|GroupLeg|BulkCloseLeg|ReportMeta017|ENUM_TIMEFRAMES|ENUM_ORDER_TYPE)\s+(\w+)/g,'let $1');}
+function install(ctx,name,args='',change=s=>s){vm.runInContext('function '+name+'('+args+')'+translate(change(body(name))),ctx);}
+module.exports={root,dir,source,body,translate,install};
+
+

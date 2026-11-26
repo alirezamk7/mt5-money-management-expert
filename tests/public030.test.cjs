@@ -1,0 +1,19 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const {install,body,dir}=require('./mql-host.cjs');
+const results=[],saved=new Map();
+const c={MathMax:Math.max,MathMin:Math.min,StringLen:s=>s.length,StringSubstr:(s,a,n)=>n===undefined?s.slice(a):s.slice(a,a+n),StringFind:(s,x)=>s.indexOf(x),StringToInteger:s=>Number(s),Trim:s=>s.trim(),StringReplace:()=>{},
+g_check_labels:Array(7).fill(''),g_entry:Array(7).fill(false),g_market_labels:['Channel','RSI','Trend'],g_context:Array.from({length:3},()=>[0,0,0]),g_mood:Array(6).fill(false),g_signal_bar:0,SavePublicPreferences:()=>saved.set('saved',true),MarkSettingsDirty:()=>{},Dirty:()=>{}};
+vm.createContext(c);
+for(const [f,args] of [['ConfiguredChecks',''],['Score',''],['Missing',''],['ClearEntry',''],['NegativeMood',''],['HandlePublicPreferenceEdit','id,text']])install(c,f,args,s=>s.replace(/StringReplace\(text,[^;]+;/g,''));
+function test(name,fn){try{fn();results.push({name,ok:true})}catch(e){results.push({name,ok:false,error:e.message})}}
+test('An unconfigured checklist cannot imply readiness',()=>{assert.equal(c.Score(),0);assert.equal(c.ConfiguredChecks(),0);assert(c.Missing().includes('Settings'));});
+test('Only named rules contribute to completion, without strategy weights',()=>{c.g_check_labels[0]='Check trend';c.g_check_labels[3]='Wait for close';c.g_entry[1]=true;c.g_entry[0]=true;assert.equal(c.Score(),50);c.g_entry[3]=true;assert.equal(c.Score(),100);assert.equal(c.Missing(),'');});
+test('Renaming a rule invalidates exactly that prior confirmation',()=>{c.HandlePublicPreferenceEdit('condition0','New rule');assert.equal(c.g_entry[0],false);assert.equal(c.g_entry[3],true);assert.equal(c.Score(),50);});
+test('An empty label removes the condition from completion',()=>{c.HandlePublicPreferenceEdit('condition0','  ');assert.equal(c.ConfiguredChecks(),1);assert.equal(c.Score(),100);});
+test('Renaming one market field resets that column on all three timeframes',()=>{c.g_context=[[1,2,3],[2,3,1],[3,1,2]];c.HandlePublicPreferenceEdit('marketLabel1','Momentum');assert.deepEqual(c.g_context,[[1,0,3],[2,0,1],[3,0,2]]);});
+test('Overlong labels are bounded; out-of-range IDs cannot change other rules',()=>{c.HandlePublicPreferenceEdit('condition2','a'.repeat(200));assert.equal(c.g_check_labels[2].length,160);const before=JSON.stringify(c.g_check_labels);c.HandlePublicPreferenceEdit('condition7','bad');assert.equal(JSON.stringify(c.g_check_labels),before);});
+test('M5 reset clears all seven confirmations',()=>{c.g_entry.fill(true);c.ClearEntry();assert(c.g_entry.every(x=>!x));});
+test('Emotions warn independently of checklist completion',()=>{const score=c.Score();c.g_mood[0]=true;assert.equal(c.NegativeMood(),false);c.g_mood[1]=true;assert.equal(c.NegativeMood(),true);assert.equal(c.Score(),score);});
+test('No personal strategy or cloud controls remain in checklist UI or snapshots',()=>{const panel=fs.readFileSync(path.join(dir,'Panel.mqh'),'utf8'),storage=fs.readFileSync(path.join(dir,'Storage.mqh'),'utf8');for(const text of [panel,storage])assert(!/g_profile|g_confluence|g_entry_extra|price cloud|CVD cloud/.test(text));assert(!/profile:|conf:|exit:|zoneNote:/.test(panel));});
+test('Source package has no font resources, memory-font DLL or historical news seed',()=>{const fonts=fs.readFileSync(path.join(dir,'Fonts023.mqh'),'utf8'),seed=fs.readFileSync(path.join(dir,'FFSeed.mqh'),'utf8');assert(!/#resource|gdi32|AddFontMemResourceEx/.test(fonts));assert(seed.includes('FF_SEED="[]"'));});
+const report={passed:results.filter(r=>r.ok).length,failed:results.filter(r=>!r.ok).length,results};fs.writeFileSync(path.join(__dirname,'public030-results.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));if(report.failed)process.exitCode=1;

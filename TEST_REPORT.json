@@ -1,0 +1,22 @@
+{
+  "product": "Alireza Public",
+  "version": "0.3.0",
+  "date": "2026-11-25",
+  "compile_errors": 0,
+  "compile_warnings": [
+    "Pre-1.0 MQL5 Market version-format warning"
+  ],
+  "indicator_compile_errors": 0,
+  "indicator_compile_warnings": 0,
+  "automated_checks_passed": 164,
+  "automated_checks_failed": 0,
+  "portable_checks_passed": 94,
+  "native_checks_passed": 66,
+  "browser_report_checks_passed": 4,
+  "portable_package_checks_rerun": true,
+  "broker_execution_tested": false,
+  "screenshot_data": "Synthetic price and account fixtures",
+  "native_capture_count": 17,
+  "translation_status": "Seven core UI locales; advanced diagnostics can fall back to English; English report exports",
+  "previous_release_sha256": "32d5291828933ad35cd2c16c3ed38a95a0d8921fb2d6de252d0b95529484886a"
+}
