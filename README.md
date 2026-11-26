@@ -8,6 +8,8 @@
 
 [Get started](#get-started) · [User guide](docs/USER_GUIDE.md) · [Screenshot gallery](docs/SCREENSHOTS.md) · [Detailed HTML guide](docs/PROJECT_OVERVIEW.html) · [Roadmap](docs/ROADMAP.md) · [Build from source](docs/DEVELOPMENT.md)
 
+**[View Project Website](https://alirezamk7.github.io/mt5-money-management-expert/)** · [Read the user guide](docs/USER_GUIDE.md)
+
 **Public preview 0.3.0** · **MQL5 / Windows / MetaTrader 5** · **MIT license**
 
 </div>
@@ -116,7 +118,7 @@ The interface can be reviewed with Algo Trading disabled. Order submission and s
 
 For calendar retrieval, add `https://nfs.faireconomy.media` to the MT5 WebRequest allowlist. News titles, numerical values and coverage depend on the provider and MT5. Missing coverage is not evidence that no news exists. The public distribution contains no historical provider-feed snapshot or hard-coded actual releases.
 
-Full installation and workflow details are in the [user guide](docs/USER_GUIDE.md). The [detailed HTML overview](docs/PROJECT_OVERVIEW.html) is a standalone document: download it with the repository and open it in a browser. GitHub displays this README directly; HTML hosting is a separate optional step.
+Full installation and workflow details are in the [user guide](docs/USER_GUIDE.md). The [project website](https://alirezamk7.github.io/mt5-money-management-expert/) presents the visual overview, workflow, screenshots and roadmap. The [offline HTML guide](docs/PROJECT_OVERVIEW.html) can also be downloaded with the repository and opened in a browser. GitHub displays this README directly below the file list.
 
 ## Languages and appearance
 
